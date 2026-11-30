@@ -1,0 +1,1100 @@
+{
+  "generatedFor": "2026-10",
+  "periods": {
+    "sppi": "2026-10",
+    "port": "2026-08",
+    "trade": "2026-10",
+    "commodity": "2026-10"
+  },
+  "periodMismatch": true,
+  "gaps": [
+    "航路別の船腹供給量・消化率 — 需給のどちら側から動いたかは説明できない",
+    "日本発着に限定した欠航便数 — 日本の航路そのものの供給は示せない"
+  ],
+  "publicationLag": "世界のスポット指数は週次で直近まで公表される。日本の企業向けサービス価格指数は月次で、当月分の公表までに約2か月かかる。したがって、直近のスポットの動きは、まだ公表されていない日本の指数がどちらを向くかを考える材料になる。ただし転嫁の幅と時期は契約条件によって異なり、データからは特定できない。",
+  "sppi": {
+    "period": "2026-10",
+    "source": "日本銀行 企業向けサービス価格指数(SPPI)",
+    "baseYear": "2020",
+    "unit": "index",
+    "basisNote": "円ベースは契約通貨ベースに為替変動を加えたもの。両者の差は定義上すべて為替要因であり、個別系列ごとの根拠を要しない。契約通貨ベースが運賃そのものの動きに近い。為替換算による上乗せ分は、基準年からのぶんと前年同月比のぶんの両方を算出済みで渡している。いずれも円ベース÷契約通貨ベースで求めた値であり、自分で計算しない。これは系列ごとの契約構成に対する為替の効きであって、ドル円の変動率そのものではない。【用語の区別】次の四つは別の概念であり、まとめて「為替寄与」と呼んではならない。(1)単純差=円ベースの伸び率-契約通貨ベースの伸び率。単位はポイント。(2)為替換算による上乗せ率=(1+円ベース伸び)÷(1+契約通貨ベース伸び)-1。単位は%。積の関係で求める。(3)指数の比=円ベース指数÷契約通貨ベース指数-1。基準年からの累積。単位は%。(4)指数差が円ベース指数に占める割合。単位は%。【必須】(1)を述べるときは「ポイント」、(2)(3)(4)を述べるときは「%」と書き分ける。(2)を(1)から引き算で導けるように書かない — 積の関係なので合わない。",
+    "hierarchyNote": "各系列に付した親系列は日本銀行の品目分類にもとづく。親系列がある場合は「陸上貨物輸送のうち道路貨物輸送」のように内訳として書いてよい。親系列が示されていない系列については階層に触れない。【重要】親系列は品目分類上の親であって、子系列の合計ではない。SPPI は加重平均の指数であり、足し算では出ない。「航空貨物輸送は国際と国内の合計」のようには書かない。書けるのは「〜のうち」「〜の内訳」という分類関係までである。",
+    "series": [
+      {
+        "name": "航空貨物輸送",
+        "category": "air",
+        "yen": 126.2,
+        "contract": 94.2,
+        "parent": "運輸・郵便",
+        "yoyYenPct": 25.198412698412696,
+        "yoyContractPct": 20.306513409961703,
+        "fxSinceBasePct": 34,
+        "fxYoyPct": 4.1
+      },
+      {
+        "name": "国際航空貨物輸送",
+        "category": "air",
+        "yen": 139.8,
+        "contract": 97.1,
+        "parent": "航空貨物輸送",
+        "yoyYenPct": 32.51184834123224,
+        "yoyContractPct": 28.609271523178805,
+        "fxSinceBasePct": 44,
+        "fxYoyPct": 3
+      },
+      {
+        "name": "国内航空貨物輸送",
+        "category": "air",
+        "yen": 85.5,
+        "contract": null,
+        "parent": "航空貨物輸送",
+        "yoyYenPct": -1.2702078521939941,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      },
+      {
+        "name": "陸上貨物輸送",
+        "category": "land",
+        "yen": 113.4,
+        "contract": null,
+        "parent": "運輸・郵便",
+        "yoyYenPct": 4.612546125461248,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      },
+      {
+        "name": "鉄道貨物輸送",
+        "category": "land",
+        "yen": 109.1,
+        "contract": null,
+        "parent": "陸上貨物輸送",
+        "yoyYenPct": 2.730696798493404,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      },
+      {
+        "name": "道路貨物輸送",
+        "category": "land",
+        "yen": 113.4,
+        "contract": null,
+        "parent": "陸上貨物輸送",
+        "yoyYenPct": 4.516129032258065,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      },
+      {
+        "name": "海上貨物輸送",
+        "category": "ocean",
+        "yen": 203.4,
+        "contract": 164,
+        "parent": "運輸・郵便",
+        "yoyYenPct": 55.62356541698548,
+        "yoyContractPct": 42.237640936686915,
+        "fxSinceBasePct": 24,
+        "fxYoyPct": 9.4
+      },
+      {
+        "name": "外航貨物輸送",
+        "category": "ocean",
+        "yen": 347.2,
+        "contract": 240.2,
+        "parent": "海上貨物輸送",
+        "yoyYenPct": 120.44444444444444,
+        "yoyContractPct": 107.60587726879862,
+        "fxSinceBasePct": 44.5,
+        "fxYoyPct": 6.2
+      },
+      {
+        "name": "外航貨物輸送（除外航タンカー）",
+        "category": "ocean",
+        "yen": 219.4,
+        "contract": 150.4,
+        "parent": "外航貨物輸送",
+        "yoyYenPct": 36.52769135034226,
+        "yoyContractPct": 30.442324371205554,
+        "fxSinceBasePct": 45.9,
+        "fxYoyPct": 4.7
+      },
+      {
+        "name": "内航貨物輸送",
+        "category": "ocean",
+        "yen": 141.5,
+        "contract": null,
+        "parent": "海上貨物輸送",
+        "yoyYenPct": 8.346094946401239,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      },
+      {
+        "name": "港湾運送",
+        "category": "port",
+        "yen": 105.1,
+        "contract": null,
+        "parent": "運輸・郵便",
+        "yoyYenPct": 0.09523809523808158,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      },
+      {
+        "name": "運輸・郵便",
+        "category": "total",
+        "yen": 123.5,
+        "contract": 119.7,
+        "parent": null,
+        "yoyYenPct": 9.388839681133732,
+        "yoyContractPct": 7.450628366247747,
+        "fxSinceBasePct": 3.2,
+        "fxYoyPct": 1.8
+      },
+      {
+        "name": "倉庫",
+        "category": "warehouse",
+        "yen": 105.8,
+        "contract": null,
+        "parent": "運輸・郵便",
+        "yoyYenPct": 2.420135527589551,
+        "yoyContractPct": null,
+        "fxSinceBasePct": null,
+        "fxYoyPct": null
+      }
+    ],
+    "signals": [
+      {
+        "kind": "fx_exposure_gap",
+        "intlTop": {
+          "name": "外航貨物輸送",
+          "category": "ocean",
+          "yen": 347.2,
+          "contract": 240.2,
+          "parent": "海上貨物輸送",
+          "yoyYenPct": 120.44444444444444,
+          "yoyContractPct": 107.60587726879862,
+          "fxSinceBasePct": 44.5,
+          "fxYoyPct": 6.2
+        },
+        "domesticLow": {
+          "name": "国内航空貨物輸送",
+          "category": "air",
+          "yen": 85.5,
+          "contract": null,
+          "parent": "航空貨物輸送",
+          "yoyYenPct": -1.2702078521939941,
+          "yoyContractPct": null,
+          "fxSinceBasePct": null,
+          "fxYoyPct": null
+        },
+        "note": "外貨建て契約の系列(契約通貨ベースが公表される)と円建て契約の系列(契約通貨ベースが公表されない)で伸びが大きく分かれている。国際の系列は円安がそのまま上乗せされ、国内の系列は上乗せされない。これが両者の差の主要因である。両者を必ず並べて述べ、契約通貨の違いで説明する。"
+      },
+      {
+        "kind": "contract_below_base",
+        "series": "航空貨物輸送",
+        "contract": 94.2,
+        "yen": 126.2,
+        "note": "契約通貨ベース 94.2 — 基準年(2020年)を下回る。円ベース 126.2 との差は為替要因。"
+      },
+      {
+        "kind": "contract_below_base",
+        "series": "国際航空貨物輸送",
+        "contract": 97.1,
+        "yen": 139.8,
+        "note": "契約通貨ベース 97.1 — 基準年(2020年)を下回る。円ベース 139.8 との差は為替要因。"
+      }
+    ],
+    "history": {
+      "months": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "series": [
+        {
+          "name": "外航貨物輸送",
+          "yen": [
+            161.7,
+            157.6,
+            160.2,
+            156.6,
+            156.2,
+            147.5,
+            149.3,
+            153.3,
+            155,
+            156,
+            159.8,
+            157.5,
+            166.1,
+            166.5,
+            162.8,
+            172.1,
+            225.2,
+            234.6,
+            241.3,
+            232.9,
+            259.5,
+            272.3,
+            315.8,
+            347.2
+          ],
+          "contract": [
+            117.3,
+            114.5,
+            114.6,
+            114.9,
+            116.5,
+            113,
+            114.1,
+            117.2,
+            116.9,
+            116.9,
+            119.6,
+            115.7,
+            119.6,
+            119.3,
+            116.2,
+            123.7,
+            157.2,
+            162.5,
+            167.9,
+            160,
+            175.9,
+            188.6,
+            220.9,
+            240.2
+          ]
+        },
+        {
+          "name": "国際航空貨物輸送",
+          "yen": [
+            103.7,
+            103.9,
+            106.8,
+            108.4,
+            106.4,
+            96.5,
+            96.8,
+            96.2,
+            96.4,
+            93.4,
+            100.3,
+            105.5,
+            110.5,
+            112.2,
+            113.6,
+            116.1,
+            119.1,
+            135.7,
+            152.7,
+            142.4,
+            132.7,
+            123.3,
+            133.9,
+            139.8
+          ],
+          "contract": [
+            74.9,
+            75.6,
+            76.4,
+            79.6,
+            79.2,
+            73.5,
+            72.9,
+            72.1,
+            70.9,
+            68.5,
+            73.1,
+            75.5,
+            77.3,
+            77.8,
+            78.3,
+            80.4,
+            81.3,
+            92.9,
+            106.3,
+            98.1,
+            90,
+            84.8,
+            93.2,
+            97.1
+          ]
+        }
+      ]
+    }
+  },
+  "port": {
+    "period": "2026-08",
+    "source": "国土交通省 港湾統計",
+    "unit": "TEU",
+    "scope": "主要6港 外国貿易コンテナ",
+    "isPreliminary": true,
+    "total": {
+      "teu": 1136881,
+      "exportTeu": 549573,
+      "importTeu": 587308,
+      "yoyPct": -1.1852921901265319
+    },
+    "ports": [
+      {
+        "code": "JPTYO",
+        "name": "東京港",
+        "teu": 342747,
+        "exportTeu": 156937,
+        "importTeu": 185810,
+        "yoyPct": -4.253393412352324
+      },
+      {
+        "code": "JPYOK",
+        "name": "横浜港",
+        "teu": 230269,
+        "exportTeu": 116563,
+        "importTeu": 113706,
+        "yoyPct": -1.7984016103306857
+      },
+      {
+        "code": "JPNGO",
+        "name": "名古屋港",
+        "teu": 221493,
+        "exportTeu": 110468,
+        "importTeu": 111025,
+        "yoyPct": 0.6086676084359368
+      },
+      {
+        "code": "JPOSA",
+        "name": "大阪港",
+        "teu": 169456,
+        "exportTeu": 77018,
+        "importTeu": 92438,
+        "yoyPct": 3.9620118038258028
+      },
+      {
+        "code": "JPUKB",
+        "name": "神戸港",
+        "teu": 164336,
+        "exportTeu": 84696,
+        "importTeu": 79640,
+        "yoyPct": -1.9480790687406397
+      },
+      {
+        "code": "JPKWS",
+        "name": "川崎港",
+        "teu": 8580,
+        "exportTeu": 3891,
+        "importTeu": 4689,
+        "yoyPct": 17.42165047214999
+      }
+    ]
+  },
+  "trade": {
+    "period": "2026-10",
+    "source": "財務省貿易統計",
+    "unit": "thousand_jpy",
+    "total": {
+      "exportJpy": 11765500980,
+      "importJpy": 12246223103,
+      "balanceJpy": -480722123,
+      "yoyExportPct": 20.5,
+      "yoyImportPct": 21.599999999999994
+    },
+    "countries": [
+      {
+        "name": "米国",
+        "exportJpy": 2173597841,
+        "importJpy": 1483754731,
+        "balanceJpy": 689843110,
+        "yoyExportPct": 23.900000000000006,
+        "yoyImportPct": 19.799999999999997
+      },
+      {
+        "name": "中国",
+        "exportJpy": 1936991135,
+        "importJpy": 2842767119,
+        "balanceJpy": -905775984,
+        "yoyExportPct": 13.299999999999997,
+        "yoyImportPct": 14.700000000000003
+      },
+      {
+        "name": "台湾",
+        "exportJpy": 976939960,
+        "importJpy": 687925988,
+        "balanceJpy": 289013972,
+        "yoyExportPct": 42.69999999999999,
+        "yoyImportPct": 54.69999999999999
+      },
+      {
+        "name": "韓国",
+        "exportJpy": 757333164,
+        "importJpy": 572641818,
+        "balanceJpy": 184691346,
+        "yoyExportPct": 31.30000000000001,
+        "yoyImportPct": 51.400000000000006
+      },
+      {
+        "name": "シンガポール",
+        "exportJpy": 522390411,
+        "importJpy": 153606228,
+        "balanceJpy": 368784183,
+        "yoyExportPct": 107.19999999999999,
+        "yoyImportPct": 57.69999999999999
+      },
+      {
+        "name": "香港",
+        "exportJpy": 519242368,
+        "importJpy": 12609874,
+        "balanceJpy": 506632494,
+        "yoyExportPct": -10.799999999999997,
+        "yoyImportPct": 2.299999999999997
+      },
+      {
+        "name": "タイ",
+        "exportJpy": 434964410,
+        "importJpy": 420169918,
+        "balanceJpy": 14794492,
+        "yoyExportPct": 18.700000000000003,
+        "yoyImportPct": 21.5
+      },
+      {
+        "name": "ベトナム",
+        "exportJpy": 298572247,
+        "importJpy": 521883443,
+        "balanceJpy": -223311196,
+        "yoyExportPct": 14,
+        "yoyImportPct": 25
+      },
+      {
+        "name": "ドイツ",
+        "exportJpy": 283084317,
+        "importJpy": 314316760,
+        "balanceJpy": -31232443,
+        "yoyExportPct": 18.299999999999997,
+        "yoyImportPct": 28.80000000000001
+      },
+      {
+        "name": "オーストラリア",
+        "exportJpy": 274043438,
+        "importJpy": 593170464,
+        "balanceJpy": -319127026,
+        "yoyExportPct": 11.900000000000006,
+        "yoyImportPct": 2
+      },
+      {
+        "name": "インド",
+        "exportJpy": 258352099,
+        "importJpy": 122314009,
+        "balanceJpy": 136038090,
+        "yoyExportPct": 11.400000000000006,
+        "yoyImportPct": 36.5
+      },
+      {
+        "name": "マレーシア",
+        "exportJpy": 252319591,
+        "importJpy": 338379327,
+        "balanceJpy": -86059736,
+        "yoyExportPct": 35.80000000000001,
+        "yoyImportPct": 24.900000000000006
+      },
+      {
+        "name": "メキシコ",
+        "exportJpy": 221662543,
+        "importJpy": 118116561,
+        "balanceJpy": 103545982,
+        "yoyExportPct": 37.80000000000001,
+        "yoyImportPct": 22.900000000000006
+      },
+      {
+        "name": "カナダ",
+        "exportJpy": 186506213,
+        "importJpy": 197432899,
+        "balanceJpy": -10926686,
+        "yoyExportPct": 24.799999999999997,
+        "yoyImportPct": 12.299999999999997
+      },
+      {
+        "name": "英国",
+        "exportJpy": 182168149,
+        "importJpy": 133833864,
+        "balanceJpy": 48334285,
+        "yoyExportPct": 25.799999999999997,
+        "yoyImportPct": 17.299999999999997
+      }
+    ]
+  },
+  "commodity": {
+    "period": "2026-10",
+    "source": "財務省貿易統計 概況品別国別表",
+    "unit": "thousand_jpy",
+    "export": [
+      {
+        "name": "機械類及び輸送用機器",
+        "valueJpy": 6869440841,
+        "sharePct": 58.38630120958946
+      },
+      {
+        "name": "特殊取扱品",
+        "valueJpy": 1355783708,
+        "sharePct": 11.523382729767958
+      },
+      {
+        "name": "化学製品",
+        "valueJpy": 1202780640,
+        "sharePct": 10.222944539672293
+      },
+      {
+        "name": "原料別製品",
+        "valueJpy": 1140564667,
+        "sharePct": 9.694144507223525
+      },
+      {
+        "name": "雑製品",
+        "valueJpy": 628525610,
+        "sharePct": 5.3421066478037895
+      },
+      {
+        "name": "鉱物性燃料",
+        "valueJpy": 235220664,
+        "sharePct": 1.999240528727575
+      },
+      {
+        "name": "原材料",
+        "valueJpy": 189110165,
+        "sharePct": 1.6073277739848524
+      },
+      {
+        "name": "食料品及び動物",
+        "valueJpy": 115816617,
+        "sharePct": 0.9843747172081745
+      },
+      {
+        "name": "飲料及びたばこ",
+        "valueJpy": 23024756,
+        "sharePct": 0.19569720013741396
+      },
+      {
+        "name": "動植物性油脂",
+        "valueJpy": 5233312,
+        "sharePct": 0.044480145884956614
+      }
+    ],
+    "import": [
+      {
+        "name": "機械類及び輸送用機器",
+        "valueJpy": 4031360761,
+        "sharePct": 32.919217027921235
+      },
+      {
+        "name": "鉱物性燃料",
+        "valueJpy": 2516133061,
+        "sharePct": 20.546196487173376
+      },
+      {
+        "name": "雑製品",
+        "valueJpy": 1403724680,
+        "sharePct": 11.462511079486415
+      },
+      {
+        "name": "化学製品",
+        "valueJpy": 1262426456,
+        "sharePct": 10.308700448963231
+      },
+      {
+        "name": "原料別製品",
+        "valueJpy": 1044742222,
+        "sharePct": 8.531138239218146
+      },
+      {
+        "name": "食料品及び動物",
+        "valueJpy": 840226531,
+        "sharePct": 6.861107493576259
+      },
+      {
+        "name": "原材料",
+        "valueJpy": 777374995,
+        "sharePct": 6.347875491583717
+      },
+      {
+        "name": "特殊取扱品",
+        "valueJpy": 263026107,
+        "sharePct": 2.1478141038894316
+      },
+      {
+        "name": "飲料及びたばこ",
+        "valueJpy": 73830245,
+        "sharePct": 0.6028817569223734
+      },
+      {
+        "name": "動植物性油脂",
+        "valueJpy": 33378045,
+        "sharePct": 0.27255787126582126
+      }
+    ]
+  },
+  "global": {
+    "source": "各指数の公表機関(SSE・Drewry・Freightos・Baltic Exchange ほか)",
+    "unit": "index / USD",
+    "asOf": "2026-11-16",
+    "indices": [
+      {
+        "code": "SCFI",
+        "label": "SCFI 総合",
+        "unit": null,
+        "value": 3503.78,
+        "changePct": -1.92,
+        "asOf": "2026-11-16"
+      },
+      {
+        "code": "SCFI_EU",
+        "label": "SCFI 上海→欧州",
+        "unit": null,
+        "value": 2325,
+        "changePct": null,
+        "asOf": "2026-11-02"
+      },
+      {
+        "code": "SCFI_USWC",
+        "label": "SCFI 上海→米西岸",
+        "unit": null,
+        "value": 7381,
+        "changePct": null,
+        "asOf": "2026-11-02"
+      },
+      {
+        "code": "SCFI_USEC",
+        "label": "SCFI 上海→米東岸",
+        "unit": null,
+        "value": 9857,
+        "changePct": null,
+        "asOf": "2026-11-02"
+      },
+      {
+        "code": "CCFI",
+        "label": "CCFI 総合",
+        "unit": null,
+        "value": 1923.21,
+        "changePct": 0.21,
+        "asOf": "2026-11-16"
+      },
+      {
+        "code": "WCI",
+        "label": "WCI 総合",
+        "unit": null,
+        "value": 4176,
+        "changePct": -3,
+        "asOf": "2026-11-16"
+      },
+      {
+        "code": "FBX",
+        "label": "FBX 総合",
+        "unit": null,
+        "value": 3487.2,
+        "changePct": 0.06,
+        "asOf": "2026-11-16"
+      },
+      {
+        "code": "BDI",
+        "label": "BDI(バルク)",
+        "unit": null,
+        "value": 2695,
+        "changePct": null,
+        "asOf": "2026-11-02"
+      },
+      {
+        "code": "VLSFO",
+        "label": "VLSFO(低硫黄C重油)",
+        "unit": null,
+        "value": 954,
+        "changePct": null,
+        "asOf": "2026-11-02"
+      },
+      {
+        "code": "HSFO",
+        "label": "HSFO(高硫黄C重油)",
+        "unit": null,
+        "value": 818,
+        "changePct": null,
+        "asOf": "2026-11-02"
+      }
+    ],
+    "containerUp": 2,
+    "containerDown": 2,
+    "containerTotal": 4,
+    "asOfNote": "世界のスポット指数は週次、日本の統計は月次で基準日が揃わない。両者を同一時点の動きとして比較してはならない。同時期に観測された事実として並べるまでである。",
+    "history": {
+      "weeks": [
+        "2026-05-25",
+        "2026-06-01",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-06-22",
+        "2026-06-29",
+        "2026-07-06",
+        "2026-07-13",
+        "2026-07-20",
+        "2026-07-27",
+        "2026-08-03",
+        "2026-08-10",
+        "2026-08-17",
+        "2026-08-24",
+        "2026-08-31",
+        "2026-09-07",
+        "2026-09-14",
+        "2026-09-21",
+        "2026-09-28",
+        "2026-10-05",
+        "2026-10-12",
+        "2026-10-19",
+        "2026-10-26",
+        "2026-11-02",
+        "2026-11-09",
+        "2026-11-16"
+      ],
+      "series": [
+        {
+          "code": "SCFI",
+          "label": "SCFI 総合",
+          "values": [
+            2571.73,
+            2726,
+            2985,
+            3122,
+            3240,
+            3327,
+            3184.82,
+            3080,
+            3063,
+            3205.97,
+            3276.14,
+            3355,
+            3410,
+            3510,
+            3590,
+            3662,
+            3688,
+            3686.62,
+            3662,
+            3664,
+            3679.58,
+            3681,
+            3687,
+            3633,
+            3572.33,
+            3503.78
+          ]
+        },
+        {
+          "code": "CCFI",
+          "label": "CCFI 総合",
+          "values": [
+            1366.76,
+            1411.6,
+            1480.11,
+            1599.07,
+            1710.47,
+            1811.15,
+            1873.15,
+            1910.67,
+            1901.27,
+            1857.04,
+            1839.61,
+            1846.96,
+            1821.65,
+            1833.99,
+            1837.01,
+            1862.18,
+            1897.15,
+            1917.68,
+            1923.93,
+            1912.38,
+            1922.64,
+            1876.27,
+            1881.82,
+            null,
+            1919.27,
+            1923.21
+          ]
+        },
+        {
+          "code": "WCI",
+          "label": "WCI 総合",
+          "values": [
+            null,
+            3433,
+            3549,
+            3969,
+            4166,
+            4530,
+            4639,
+            4547,
+            4374,
+            4255,
+            4297,
+            4339,
+            4526,
+            4473,
+            4465,
+            4476,
+            4500,
+            4468,
+            4434,
+            4351,
+            4485,
+            4585,
+            4429,
+            4389,
+            4305,
+            4176
+          ]
+        },
+        {
+          "code": "FBX",
+          "label": "FBX 総合",
+          "values": [
+            null,
+            2862.75,
+            2888.8,
+            3273.4,
+            3433,
+            3714.6,
+            3979.6,
+            3852.8,
+            3664.6,
+            3627.6,
+            3607,
+            3689.8,
+            3570.8,
+            3590,
+            3520,
+            3498.6,
+            3407.4,
+            3380.4,
+            3343,
+            3344,
+            3397.2,
+            3560.2,
+            3513.4,
+            3451.8,
+            3485.2,
+            3487.2
+          ]
+        }
+      ]
+    }
+  },
+  "rail": {
+    "source": "ERAI (Eurasian Rail Alliance Index)",
+    "asOf": "2026-11-01",
+    "indices": [
+      {
+        "code": "ERAI",
+        "label": "ERAI 総合",
+        "unit": null,
+        "value": 3891,
+        "changePct": -0.99,
+        "asOf": "2026-10-01"
+      },
+      {
+        "code": "ERAI_WEST",
+        "label": "ERAI 西航(中国→欧州)",
+        "unit": null,
+        "value": 4082,
+        "changePct": -0.05,
+        "asOf": "2026-10-01"
+      },
+      {
+        "code": "ERAI_EAST",
+        "label": "ERAI 東航(欧州→中国)",
+        "unit": null,
+        "value": 2602,
+        "changePct": 0.04,
+        "asOf": "2026-10-01"
+      },
+      {
+        "code": "ERAI_TRANSIT_DAYS",
+        "label": "ERAI 平均輸送日数",
+        "unit": "日",
+        "value": 9,
+        "changePct": null,
+        "asOf": "2026-11-01"
+      }
+    ],
+    "changeBasis": "前月比",
+    "note": "中国–欧州の鉄道運賃と輸送日数。日本発着ではないが、アジア–欧州の代替ルートとして参照する。変化率は前月比である。前年同月比ではない。"
+  },
+  "supply": {
+    "source": "Drewry Cancelled Sailings Tracker",
+    "unit": "sailings",
+    "scope": "主要East-West航路(アジア〜欧州・太平洋・大西洋)。日本発着に限った数字ではない。",
+    "asOf": "2026-11-20",
+    "blankedSailings": 42,
+    "plannedSailings": 724,
+    "blankPct": 5.8,
+    "recentNote": "公表週は連続していない。欠けている週がある。「直近N週」とは書かず、日付を挙げて「公表された直近N回」として述べる。",
+    "recent": [
+      {
+        "week": "2026-11-20",
+        "blankedSailings": 42,
+        "blankPct": 5.8
+      },
+      {
+        "week": "2026-11-13",
+        "blankedSailings": 52,
+        "blankPct": 7.3
+      },
+      {
+        "week": "2026-11-06",
+        "blankedSailings": 46,
+        "blankPct": 6.4
+      },
+      {
+        "week": "2026-10-30",
+        "blankedSailings": 56,
+        "blankPct": 7.8
+      },
+      {
+        "week": "2026-10-16",
+        "blankedSailings": 44,
+        "blankPct": 6.2
+      },
+      {
+        "week": "2026-10-09",
+        "blankedSailings": 34,
+        "blankPct": 5
+      }
+    ],
+    "recentSpanWeeks": 7
+  },
+  "route": {
+    "unit": "TEU",
+    "northAmerica": {
+      "label": "北米往航(アジア→米国)",
+      "period": "2026-10",
+      "direction": "往航",
+      "source": "日本海事センター 北米コンテナ航路(PIERSデータを基に作成)",
+      "total": {
+        "name": "18ヶ国・地域 合計",
+        "teu": 2164025,
+        "yoyPct": 21.2,
+        "sharePct": 100,
+        "cumTeu": 19015782,
+        "cumYoyPct": 3.4
+      },
+      "japan": {
+        "name": "日本",
+        "teu": 56837,
+        "yoyPct": 1.3,
+        "sharePct": 2.6,
+        "cumTeu": 549995,
+        "cumYoyPct": -1.4
+      },
+      "peers": [
+        {
+          "name": "中国",
+          "teu": 1147815,
+          "yoyPct": 27.9,
+          "sharePct": 53,
+          "cumTeu": 9460698,
+          "cumYoyPct": 2.4
+        },
+        {
+          "name": "韓国",
+          "teu": 129690,
+          "yoyPct": 29.6,
+          "sharePct": 6,
+          "cumTeu": 1110227,
+          "cumYoyPct": 0.2
+        },
+        {
+          "name": "台湾",
+          "teu": 52154,
+          "yoyPct": 7.2,
+          "sharePct": 2.4,
+          "cumTeu": 511064,
+          "cumYoyPct": -8.5
+        },
+        {
+          "name": "ベトナム",
+          "teu": 318979,
+          "yoyPct": 10,
+          "sharePct": 14.7,
+          "cumTeu": 3088530,
+          "cumYoyPct": 7.5
+        }
+      ],
+      "hasCountryDetail": true
+    },
+    "europe": {
+      "label": "欧州往航(アジア→欧州)",
+      "period": "2026-09",
+      "direction": "往航",
+      "source": "日本海事センター 欧州コンテナ航路(Container Trades Statisticsを基に作成)",
+      "total": {
+        "name": "アジア 合計",
+        "teu": 1971303,
+        "yoyPct": 21.1,
+        "sharePct": 100,
+        "cumTeu": 16499089,
+        "cumYoyPct": 11.4
+      },
+      "japan": null,
+      "peers": [
+        {
+          "name": "北東アジア 計",
+          "teu": 127739,
+          "yoyPct": -8.2,
+          "sharePct": 6.5,
+          "cumTeu": 1261895,
+          "cumYoyPct": -4.6
+        },
+        {
+          "name": "東南アジア 計",
+          "teu": 237482,
+          "yoyPct": 13,
+          "sharePct": 12,
+          "cumTeu": 2138939,
+          "cumYoyPct": 12
+        },
+        {
+          "name": "中華地域 計",
+          "teu": 1606080,
+          "yoyPct": 25.6,
+          "sharePct": 81.5,
+          "cumTeu": 13098246,
+          "cumYoyPct": 13.1
+        }
+      ],
+      "hasCountryDetail": false
+    },
+    "note": "北米は国別、欧州は地域別までの公表である。欧州航路に日本単独の数字は無く、日本は北東アジアに含まれる — 日本の数字として書かない。航路別の荷動き量であり、日本の港湾取扱量(港湾統計)とは母集団が異なる。両者を足したり、一方から他方を説明したりしない。"
+  },
+  "crossCheck": {
+    "checked": true,
+    "tradeTotalExport": 11765500980,
+    "commoditySum": 11765500980,
+    "diffPct": 0,
+    "ok": true
+  }
+}

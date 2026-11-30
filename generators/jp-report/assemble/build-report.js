@@ -8,6 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { load: loadFactsheet, LATEST: LATEST_FACTSHEET } = require('../factsheet');
 const { marked } = require('marked');
 
 const { deriveTitle, deriveDescription, buildJsonLd, periodJa, SITE_NAME } = require('./seo');
@@ -161,8 +162,9 @@ function main() {
     const f = process.argv.find((a) => a.startsWith(`--${n}=`));
     return f ? f.split('=').slice(1).join('=') : d;
   };
-  const factsheet = JSON.parse(fs.readFileSync(path.join(DRAFTS, 'jp-factsheet.json'), 'utf8'));
-  const period = arg('period', factsheet.generatedFor);
+  // 요구한 월의 보관본을 써야 한다. 차트와 표가 팩트시트에서 나온다.
+  const { factsheet, period, source } = loadFactsheet(arg('period'));
+  if (source !== LATEST_FACTSHEET) console.log(`   팩트시트 보관본 사용: ${path.basename(source)}`);
   const mdPath = path.join(DRAFTS, `jp-report-${period}.md`);
   if (!fs.existsSync(mdPath)) throw new Error(`원고 없음: ${mdPath} (writer를 먼저 실행)`);
 

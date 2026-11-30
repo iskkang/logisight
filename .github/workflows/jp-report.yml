@@ -126,7 +126,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add content/drafts/jp-report-*.md content/drafts/jp-report-*.html \
-                  content/drafts/jp-factsheet.json content/drafts/jp-chart-*.svg \
+                  content/drafts/jp-factsheet*.json content/drafts/jp-chart-*.svg \
                   outputs/cache/jp-report 2>/dev/null || true
           git diff --cached --quiet && { echo "변경 없음"; exit 0; }
           git commit -m "chore(jp-report): draft $(date -u +%Y-%m)"

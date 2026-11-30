@@ -8,6 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { load: loadFactsheet, LATEST: LATEST_FACTSHEET } = require('../factsheet');
 const puppeteer = require('puppeteer-core');
 require('dotenv').config({ path: path.resolve(__dirname, '../../../.env.local') });
 
@@ -63,8 +64,9 @@ async function main() {
     const f = process.argv.find((a) => a.startsWith(`--${n}=`));
     return f ? f.split('=').slice(1).join('=') : d;
   };
-  const factsheet = JSON.parse(fs.readFileSync(path.join(DRAFTS, 'jp-factsheet.json'), 'utf8'));
-  const period = arg('period', factsheet.generatedFor);
+  // 표지·차트·표가 팩트시트에서 나오므로 요구한 월의 보관본이여야 한다.
+  const { factsheet, period, source } = loadFactsheet(arg('period'));
+  if (source !== LATEST_FACTSHEET) console.log(`   팩트시트 보관본 사용: ${path.basename(source)}`);
   const mdPath = path.join(DRAFTS, `jp-report-${period}.md`);
   if (!fs.existsSync(mdPath)) throw new Error(`원고 없음: ${mdPath}`);
 

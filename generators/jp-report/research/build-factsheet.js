@@ -8,6 +8,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { archive: archiveFactsheet } = require('../factsheet');
 require('dotenv').config({ path: path.resolve(__dirname, '../../../.env.local') });
 
 const {
@@ -150,8 +151,11 @@ async function main() {
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, JSON.stringify(factsheet, null, 2), 'utf8');
+  // 월별 사본. 지나간 호를 재조립할 때 이번 달 수치가 심는 것을 막는다.
+  const archived = archiveFactsheet(factsheet);
 
   console.log(`✅ 팩트시트: ${outPath}`);
+  console.log(`   보관본: ${archived}`);
   console.log(`   기준월 — 무역 ${factsheet.periods.trade} / 항만 ${factsheet.periods.port} / 운임 ${factsheet.periods.sppi}`);
   if (factsheet.periodMismatch) console.log('   ⚠️ 축별 기준월 불일치 — 본문에 명시 필요');
   console.log(`   운임 계열 ${factsheet.sppi.series.length}개, 신호 ${factsheet.sppi.signals.length}건`);
