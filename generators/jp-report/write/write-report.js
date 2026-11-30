@@ -15,7 +15,7 @@ const fs = require('fs');
 const path = require('path');
 require('dotenv').config({ path: path.resolve(__dirname, '../../../.env.local') });
 
-const { callClaude, callClaudeJson } = require('../../lib/claude');
+const { callClaude, callClaudeJson, printUsage } = require('../../lib/claude');
 const { reviewSection, needsRewrite, buildIssueFeedback, splitBySeverity } = require('../verify/editorial');
 const { generationOrder, outputOrder, slimFactsheet } = require('./sections');
 const { HEDGE } = require('../verify/hedges');
@@ -191,6 +191,7 @@ function digestOf(body) {
 async function rewriteSentence(sentence, instruction) {
   const res = await callClaude({
     model: WRITER_MODEL,
+    label: 'repair',
     // sonnet은 thinking과 본문이 예산을 함께 쓴다. 한 문장이라도 넉넉히 준다.
     max_tokens: 4000,
     system: 'あなたは日本の物流専門メディアの編集記者だ。渡された一文だけを指示どおりに書き直す。',
@@ -229,6 +230,7 @@ async function writeSection(section, factsheet, digests) {
   for (let attempt = 0; attempt <= MAX_RETRY; attempt += 1) {
     const res = await callClaude({
       model: WRITER_MODEL,
+      label: `write:${section.id}`,
       max_tokens: MAX_TOKENS,
       system: systemPrompt(),
       messages: [{ role: 'user', content: userPrompt(section, slim, digests, violations, issues, hedgeNote, phraseNote, jargonNote, causeNote) }],
@@ -385,6 +387,9 @@ async function main() {
     // status: 'error' — 원고 생성 자체가 실패했다. 미해결(2)과 구분해 1로 끝낸다.
     result = { status: 'error', unresolved: [{ section: '-', type: 'error', detail: e.message }] };
   }
+
+  // 실패해도 찍는다. 빈 본문으로 죽은 실행이 토큰을 얼마 태웠는지가 바로 알고 싶은 값이다.
+  printUsage(`일본 월간 리포트 ${period} 사용량`);
 
   if (result.status === 'error') {
     console.error(`\n❌ 리포트 생성 실패: ${result.unresolved[0].detail}`);

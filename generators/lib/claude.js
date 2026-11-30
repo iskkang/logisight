@@ -42,23 +42,95 @@ function client() {
  */
 const CALL_TIMEOUT_MS = Number(process.env.CLAUDE_TIMEOUT_MS || 180000);
 
-async function callClaude({ system, messages, max_tokens = 8192, model }) {
+/**
+ * 긴 system 프롬프트에 캐시 중단점을 건다.
+ *
+ * 일본판 작성 호출은 STYLE.ja.md(13,624자)와 SEO 가이드를 system에 매번 다시 보낸다.
+ * 한 호에 작성 15회·검수 15회가 같은 내용을 되보내고 있었다 — 2026-10호 실측.
+ * 캐시 읽기는 입력 요금의 10%다.
+ *
+ * 짧은 프롬프트는 최소 캐시 길이(sonnet 1024토큰)에 못 미쳐 캐시가 걸리지 않고
+ * 쓰기 비용(1.25배)만 날 수 있으므로 충분히 길 때만 건다. 호출부가 블록 배열을
+ * 직접 주면 손대지 않는다 — 중단점을 직접 잡았다는 뜻이다.
+ */
+const CACHE_MIN_CHARS = Number(process.env.CLAUDE_CACHE_MIN_CHARS || 6000);
+
+function systemParam(system) {
+  if (!system) return {};
+  if (typeof system !== 'string') return { system };
+  if (system.length < CACHE_MIN_CHARS) return { system };
+  return { system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }] };
+}
+
+/**
+ * 사용량 집계.
+ *
+ * res.usage는 전부터 돌려주고 있었지만 호출부가 아무도 읽지 않아, 한 호에 토큰이
+ * 얼마 드는지 아무도 몰랐다. 추정으로 예산을 조절하다 2026-10호 ocean이 빈 본문을
+ * 냈다. 호출부를 고치지 않아도 되게 래퍼가 모아 둔다. label을 주면 그 단위로 쪼갠다.
+ */
+const _usage = new Map();
+
+function recordUsage(label, u) {
+  if (!u) return;
+  const key = label || '(label 없음)';
+  const a = _usage.get(key) || { calls: 0, input: 0, output: 0, cacheWrite: 0, cacheRead: 0 };
+  a.calls += 1;
+  a.input += u.input_tokens || 0;
+  a.output += u.output_tokens || 0;
+  a.cacheWrite += u.cache_creation_input_tokens || 0;
+  a.cacheRead += u.cache_read_input_tokens || 0;
+  _usage.set(key, a);
+}
+
+function usageTotals() {
+  const total = { calls: 0, input: 0, output: 0, cacheWrite: 0, cacheRead: 0 };
+  for (const a of _usage.values()) {
+    for (const k of Object.keys(total)) total[k] += a[k];
+  }
+  return { byLabel: Object.fromEntries(_usage), total };
+}
+
+function resetUsage() { _usage.clear(); }
+
+/** 실행 끝에 한 번 찍는다. 캐시 적중이 0이면 캐싱이 안 걸린 것이다. */
+function printUsage(title = 'Claude 사용량') {
+  const { byLabel, total } = usageTotals();
+  if (total.calls === 0) return;
+  const n = (v) => v.toLocaleString('en-US');
+  const rows = Object.entries(byLabel)
+    .sort((a, b) => (b[1].input + b[1].cacheRead + b[1].output) - (a[1].input + a[1].cacheRead + a[1].output));
+  const w = Math.max(14, ...rows.map(([k]) => k.length));
+  console.log(`\n📊 ${title}`);
+  console.log(`   ${'label'.padEnd(w)} ${'호출'.padStart(5)} ${'입력'.padStart(9)} ${'캐시생성'.padStart(9)} ${'캐시적중'.padStart(9)} ${'출력'.padStart(9)}`);
+  for (const [k, a] of rows) {
+    console.log(`   ${k.padEnd(w)} ${String(a.calls).padStart(6)} ${n(a.input).padStart(10)} ${n(a.cacheWrite).padStart(12)} ${n(a.cacheRead).padStart(12)} ${n(a.output).padStart(10)}`);
+  }
+  console.log(`   ${'합계'.padEnd(w)} ${String(total.calls).padStart(6)} ${n(total.input).padStart(10)} ${n(total.cacheWrite).padStart(12)} ${n(total.cacheRead).padStart(12)} ${n(total.output).padStart(10)}`);
+  const cacheable = total.cacheRead + total.cacheWrite;
+  if (cacheable > 0) {
+    console.log(`   캐시 적중률 ${Math.round((total.cacheRead / cacheable) * 100)}% — 캐시 읽기는 입력 요금의 10%다`);
+  }
+}
+
+async function callClaude({ system, messages, max_tokens = 8192, model, label }) {
   const res = await client().messages.create({
     model: model || MODEL(),
     max_tokens,
-    ...(system ? { system } : {}),
+    ...systemParam(system),
     messages,
   }, { timeout: CALL_TIMEOUT_MS });
+  recordUsage(label, res.usage);
   const text = res.content.filter((b) => b.type === 'text').map((b) => b.text).join('\n');
   return { content: [{ type: 'text', text }], usage: res.usage, stop_reason: res.stop_reason };
 }
 
 // JSON 전용 래퍼: 호출 → extractJson → 실패 시 1회 재시도 → 최종 실패 시 전체 덤프 (deepseek.js와 동일 계약)
-async function callClaudeJson({ system, messages, max_tokens = 8192, debugPrefix = 'claude', model }) {
+async function callClaudeJson({ system, messages, max_tokens = 8192, debugPrefix = 'claude', model, label }) {
   const { extractJson } = require('./parse-json');
 
   async function attempt(msgs) {
-    const msg = await callClaude({ system, messages: msgs, max_tokens, model });
+    const msg = await callClaude({ system, messages: msgs, max_tokens, model, label });
     return msg.content[0].text.trim();
   }
 
@@ -88,4 +160,4 @@ async function callClaudeJson({ system, messages, max_tokens = 8192, debugPrefix
   }
 }
 
-module.exports = { callClaude, callClaudeJson };
+module.exports = { callClaude, callClaudeJson, usageTotals, printUsage, resetUsage };

@@ -67,10 +67,18 @@ function buildIssueFeedback(issues) {
     .join('\n');
 }
 
-function buildReviewPrompt(section, body, slim) {
+/**
+ * 검수 프롬프트의 고정부 — 검사 사항과 팩트시트.
+ *
+ * 한 호에 검수를 15회 부르는데 이 부분은 글자 하나 바뀌지 않는다 —
+ * 팩트시트는 전체를 넘기므로 섹션이 달라도 같고, 검사 사항은 상수다.
+ * 그래서 여기에 캐시 중단점을 건다(reviewSection 참고).
+ *
+ * 캐싱은 고정부가 요구의 진짜 접두사여야 걸린다. 원래 맨 앞에 있던
+ * "이 섹션의 원고를 검사하라" 한 줄은 섹션마다 달라지므로 뒤로 옮겼다.
+ */
+function reviewRules(slim) {
   return [
-    `以下は月次レポート「${section.no}. ${section.title}」の原稿である。編集者として検査せよ。`,
-    '',
     '【検査項目】',
     '1. 根拠のない推測がないか。',
     '   ここで言う「根拠のない」とは、どの数値・どの事実から言えるのかが本文に示されていないものを指す。',
@@ -105,10 +113,22 @@ function buildReviewPrompt(section, body, slim) {
     '',
     '【ファクトシート】',
     JSON.stringify(slim),
+  ].join('\n');
+}
+
+/** 매 호출 달라지는 부분 — 섹션과 원고. 캐시 중단점 뒤에 온다. */
+function reviewTask(section, body) {
+  return [
+    '',
+    `以上の【検査項目】に従い、月次レポート「${section.no}. ${section.title}」の原稿を検査せよ。`,
     '',
     '【原稿】',
     body,
   ].join('\n');
+}
+
+function buildReviewPrompt(section, body, slim) {
+  return [reviewRules(slim), reviewTask(section, body)].join('\n');
 }
 
 /**
@@ -124,7 +144,15 @@ async function reviewSection(callJson, section, body, factsheet) {
     // 전체 실행이 죽었다(2026-06호 재생성에서 두 번). writer와 같은 예산으로 맞춘다.
     max_tokens: 16000,
     system: 'あなたは日本の物流専門メディアの編集デスクだ。原稿を検査し、指摘を JSON で返す。',
-    messages: [{ role: 'user', content: buildReviewPrompt(section, body, factsheet) }],
+    label: `review:${section.id}`,
+    // 고정부에만 캐시 중단점을 둔다. 원고는 매 호출 바뀌므로 그 밖에 둔다.
+    messages: [{
+      role: 'user',
+      content: [
+        { type: 'text', text: reviewRules(factsheet), cache_control: { type: 'ephemeral' } },
+        { type: 'text', text: reviewTask(section, body) },
+      ],
+    }],
     debugPrefix: `jp-editorial-${section.id}`,
   });
   return parseVerdict(raw);
@@ -132,5 +160,5 @@ async function reviewSection(callJson, section, body, factsheet) {
 
 module.exports = {
   parseVerdict, needsRewrite, isBlocking, splitBySeverity,
-  buildIssueFeedback, buildReviewPrompt, reviewSection,
+  buildIssueFeedback, buildReviewPrompt, reviewRules, reviewTask, reviewSection,
 };
