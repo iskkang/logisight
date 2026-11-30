@@ -3,7 +3,7 @@
 // 일본 월간 리포트 파이프라인 오케스트레이터.
 // 사용법: node generators/jp-report/run.js [--publish]
 //
-//   research → write(+verify 2층) → assemble → [publish]
+//   research → write(+verify 2층) → assemble → pdf → [publish]
 //
 // 발행은 완전 자동이되, 검수를 통과하지 못하면 발행하지 않고 멈춘다(fail-closed).
 // 사람이 승인 버튼을 누르지 않는다는 뜻이지, 틀린 수치를 내보낸다는 뜻이 아니다.
@@ -12,7 +12,7 @@
 //   0 — 리포트 준비(또는 발행) 완료
 //   2 — 검수 미해결. 조립도 발행도 하지 않는다. 미해결 목록은
 //       outputs/cache/jp-report/<월>/unresolved.json
-//   1 — 그 밖의 실패(팩트시트·원고 생성·조립·발행)
+//   1 — 그 밖의 실패(팩트시트·원고 생성·조립·PDF·발행)
 
 const fs = require('fs');
 const path = require('path');
@@ -73,13 +73,23 @@ function main() {
     process.exit(1);
   }
 
+  // publish.js 는 jp-report-<월>.pdf 를 요구하는데 여기에 이 단계가 없었다.
+  // 그래서 --publish 는 항상 "산출물 없음"으로 죽었고, PDF 를 사람이 따로
+  // 돌린 뒤에야 발행이 가능했다. PDF 는 사람이 읽는 검수 원고이기도 하므로
+  // 발행 여부와 관계없이 만들어 둔다.
+  const pdf = step('④ pdf — 잡지 조판 PDF', 'assemble/to-pdf.js', [`--period=${period}`]);
+  if (!pdf.ok) {
+    console.error('\n❌ PDF 생성 실패 — 원고와 HTML 은 남아 있다. 중단');
+    process.exit(1);
+  }
+
   console.log('\n' + '─'.repeat(56));
   console.log(`✅ ${period} 리포트 준비 완료`);
   if (!publish) {
     console.log('   발행하려면 --publish 를 붙여 실행한다.');
     return;
   }
-  const pub = step('④ publish — PDF 업로드 + reports 등록', 'publish.js', [`--period=${period}`]);
+  const pub = step('⑤ publish — PDF 업로드 + reports 등록', 'publish.js', [`--period=${period}`]);
   if (!pub.ok) {
     console.error('\n❌ 발행 실패 — 원고·PDF는 남아 있다. 로그를 보고 재실행한다.');
     process.exit(1);
