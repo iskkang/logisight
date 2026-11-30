@@ -28,8 +28,15 @@ const { tablesFor } = require('./tables');
 const STYLE = fs.readFileSync(path.join(__dirname, 'STYLE.ja.md'), 'utf8');
 const SEO = fs.readFileSync(path.join(__dirname, 'SEO.ja.md'), 'utf8');
 
-/** thinking이 예산을 잠식해 본문이 비는 일이 있어 넉넉히 잡는다. */
-const MAX_TOKENS = 16000;
+/**
+ * thinking이 예산을 잠식해 본문이 비는 일이 있어 넉넉히 잡는다.
+ *
+ * 16000 으로는 02. 海運이 빈 본문을 냈다(2026-10호). 이 섹션은 소섹션이 가장 많아
+ * thinking 이 길어지고, sonnet-5 의 adaptive thinking 은 max_tokens 를 thinking 과
+ * 본문이 함께 쓴다 —— thinking 이 먼저 다 쓰면 본문이 0 토큰으로 돌아온다.
+ * 한국판 월간 리포트가 같은 작업에 32000 을 쓰고 있어 그쪽에 맞춘다.
+ */
+const MAX_TOKENS = 32000;
 /**
  * 본문 모델. 기본은 lib/claude.js의 sonnet이다.
  *
