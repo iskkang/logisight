@@ -1,60 +1,11 @@
 {
-  "fetchedAt": "2026-11-28T23:19:31.931Z",
+  "fetchedAt": "2026-12-05T23:47:43.970Z",
   "routes": [
     {
       "originName": "부산",
       "destName": "롱비치",
       "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "로스앤젤레스",
-      "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "시애틀",
-      "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "뉴욕",
-      "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "노퍽",
-      "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "서배너",
-      "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "오클랜드(미국)",
-      "regionName": "북미",
-      "error": "fetch failed"
-    },
-    {
-      "originName": "부산",
-      "destName": "시카고",
-      "regionName": "북미",
       "indices": [
-        {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
         {
           "yearMon": "202511",
           "radis": 1528,
@@ -149,18 +100,1439 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3300,
-          "feu": 3900,
+          "yearMon": "202511",
+          "teu": 2300,
+          "feu": 3300,
           "teuChg": null,
           "feuChg": null
         },
         {
+          "yearMon": "202512",
+          "teu": 1600,
+          "feu": 2000,
+          "teuChg": -700,
+          "feuChg": -1300
+        },
+        {
+          "yearMon": "202601",
+          "teu": 2500,
+          "feu": 3100,
+          "teuChg": 900,
+          "feuChg": 1100
+        },
+        {
+          "yearMon": "202602",
+          "teu": 1450,
+          "feu": 1850,
+          "teuChg": -1050,
+          "feuChg": -1250
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2300,
+          "feu": 2860,
+          "teuChg": 850,
+          "feuChg": 1010
+        },
+        {
+          "yearMon": "202604",
+          "teu": 2900,
+          "feu": 3100,
+          "teuChg": 600,
+          "feuChg": 240
+        },
+        {
+          "yearMon": "202605",
+          "teu": 2400,
+          "feu": 2900,
+          "teuChg": -500,
+          "feuChg": -200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 3960,
+          "feu": 4950,
+          "teuChg": 1560,
+          "feuChg": 2050
+        },
+        {
+          "yearMon": "202607",
+          "teu": 6000,
+          "feu": 7550,
+          "teuChg": 2040,
+          "feuChg": 2600
+        },
+        {
+          "yearMon": "202608",
+          "teu": 6200,
+          "feu": 7600,
+          "teuChg": 200,
+          "feuChg": 50
+        },
+        {
+          "yearMon": "202609",
+          "teu": 6400,
+          "feu": 7900,
+          "teuChg": 200,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 6700,
+          "feu": 8500,
+          "teuChg": 300,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 6900,
+          "feu": 8500,
+          "teuChg": 200,
+          "feuChg": 0
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "로스앤젤레스",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
+          "yearMon": "202511",
+          "teu": 2300,
+          "feu": 3300,
+          "teuChg": null,
+          "feuChg": null
+        },
+        {
+          "yearMon": "202512",
+          "teu": 1600,
+          "feu": 2000,
+          "teuChg": -700,
+          "feuChg": -1300
+        },
+        {
+          "yearMon": "202601",
+          "teu": 2500,
+          "feu": 3100,
+          "teuChg": 900,
+          "feuChg": 1100
+        },
+        {
+          "yearMon": "202602",
+          "teu": 1450,
+          "feu": 1850,
+          "teuChg": -1050,
+          "feuChg": -1250
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2300,
+          "feu": 2860,
+          "teuChg": 850,
+          "feuChg": 1010
+        },
+        {
+          "yearMon": "202604",
+          "teu": 2900,
+          "feu": 3100,
+          "teuChg": 600,
+          "feuChg": 240
+        },
+        {
+          "yearMon": "202605",
+          "teu": 2400,
+          "feu": 2900,
+          "teuChg": -500,
+          "feuChg": -200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 3960,
+          "feu": 4950,
+          "teuChg": 1560,
+          "feuChg": 2050
+        },
+        {
+          "yearMon": "202607",
+          "teu": 6000,
+          "feu": 7550,
+          "teuChg": 2040,
+          "feuChg": 2600
+        },
+        {
+          "yearMon": "202608",
+          "teu": 6200,
+          "feu": 7600,
+          "teuChg": 200,
+          "feuChg": 50
+        },
+        {
+          "yearMon": "202609",
+          "teu": 6400,
+          "feu": 7900,
+          "teuChg": 200,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 6700,
+          "feu": 8500,
+          "teuChg": 300,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 6900,
+          "feu": 8500,
+          "teuChg": 200,
+          "feuChg": 0
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "시애틀",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
+          "yearMon": "202511",
+          "teu": 2300,
+          "feu": 3300,
+          "teuChg": null,
+          "feuChg": null
+        },
+        {
+          "yearMon": "202512",
+          "teu": 1600,
+          "feu": 2000,
+          "teuChg": -700,
+          "feuChg": -1300
+        },
+        {
+          "yearMon": "202601",
+          "teu": 2500,
+          "feu": 3100,
+          "teuChg": 900,
+          "feuChg": 1100
+        },
+        {
+          "yearMon": "202602",
+          "teu": 1500,
+          "feu": 1850,
+          "teuChg": -1000,
+          "feuChg": -1250
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2300,
+          "feu": 2860,
+          "teuChg": 800,
+          "feuChg": 1010
+        },
+        {
+          "yearMon": "202604",
+          "teu": 2900,
+          "feu": 3100,
+          "teuChg": 600,
+          "feuChg": 240
+        },
+        {
+          "yearMon": "202605",
+          "teu": 2400,
+          "feu": 2900,
+          "teuChg": -500,
+          "feuChg": -200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 3960,
+          "feu": 4950,
+          "teuChg": 1560,
+          "feuChg": 2050
+        },
+        {
+          "yearMon": "202607",
+          "teu": 6000,
+          "feu": 7550,
+          "teuChg": 2040,
+          "feuChg": 2600
+        },
+        {
+          "yearMon": "202608",
+          "teu": 6200,
+          "feu": 7600,
+          "teuChg": 200,
+          "feuChg": 50
+        },
+        {
+          "yearMon": "202609",
+          "teu": 6400,
+          "feu": 7900,
+          "teuChg": 200,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 6700,
+          "feu": 8500,
+          "teuChg": 300,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 6900,
+          "feu": 8500,
+          "teuChg": 200,
+          "feuChg": 0
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "뉴욕",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
+          "yearMon": "202511",
+          "teu": 3900,
+          "feu": 4300,
+          "teuChg": null,
+          "feuChg": null
+        },
+        {
+          "yearMon": "202512",
+          "teu": 2400,
+          "feu": 2950,
+          "teuChg": -1500,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202601",
+          "teu": 3200,
+          "feu": 3950,
+          "teuChg": 800,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202602",
+          "teu": 2100,
+          "feu": 2600,
+          "teuChg": -1100,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2880,
+          "feu": 3600,
+          "teuChg": 780,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202604",
+          "teu": 3100,
+          "feu": 4000,
+          "teuChg": 220,
+          "feuChg": 400
+        },
+        {
+          "yearMon": "202605",
+          "teu": 3300,
+          "feu": 4200,
+          "teuChg": 200,
+          "feuChg": 200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 5000,
+          "feu": 6150,
+          "teuChg": 1700,
+          "feuChg": 1950
+        },
+        {
+          "yearMon": "202607",
+          "teu": 7500,
+          "feu": 9500,
+          "teuChg": 2500,
+          "feuChg": 3350
+        },
+        {
+          "yearMon": "202608",
+          "teu": 9400,
+          "feu": 11000,
+          "teuChg": 1900,
+          "feuChg": 1500
+        },
+        {
+          "yearMon": "202609",
+          "teu": 9300,
+          "feu": 11300,
+          "teuChg": -100,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 11000,
+          "feu": 11900,
+          "teuChg": 1700,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 9000,
+          "feu": 10000,
+          "teuChg": -2000,
+          "feuChg": -1900
+        },
+        {
+          "yearMon": "202511",
+          "teu": 3900,
+          "feu": 4300,
+          "teuChg": -5100,
+          "feuChg": -5700
+        },
+        {
+          "yearMon": "202512",
+          "teu": 2400,
+          "feu": 2950,
+          "teuChg": -1500,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202601",
+          "teu": 3200,
+          "feu": 3950,
+          "teuChg": 800,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202602",
+          "teu": 2100,
+          "feu": 2600,
+          "teuChg": -1100,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2880,
+          "feu": 3600,
+          "teuChg": 780,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202604",
+          "teu": 3100,
+          "feu": 4000,
+          "teuChg": 220,
+          "feuChg": 400
+        },
+        {
+          "yearMon": "202605",
+          "teu": 3300,
+          "feu": 4200,
+          "teuChg": 200,
+          "feuChg": 200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 5000,
+          "feu": 6150,
+          "teuChg": 1700,
+          "feuChg": 1950
+        },
+        {
+          "yearMon": "202607",
+          "teu": 7500,
+          "feu": 9500,
+          "teuChg": 2500,
+          "feuChg": 3350
+        },
+        {
+          "yearMon": "202608",
+          "teu": 9400,
+          "feu": 11000,
+          "teuChg": 1900,
+          "feuChg": 1500
+        },
+        {
+          "yearMon": "202609",
+          "teu": 9300,
+          "feu": 11300,
+          "teuChg": -100,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 11000,
+          "feu": 11900,
+          "teuChg": 1700,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 9000,
+          "feu": 10000,
+          "teuChg": -2000,
+          "feuChg": -1900
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "노퍽",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
+          "yearMon": "202511",
+          "teu": 3900,
+          "feu": 4300,
+          "teuChg": null,
+          "feuChg": null
+        },
+        {
+          "yearMon": "202512",
+          "teu": 2400,
+          "feu": 2950,
+          "teuChg": -1500,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202601",
+          "teu": 3200,
+          "feu": 3950,
+          "teuChg": 800,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202602",
+          "teu": 2100,
+          "feu": 2600,
+          "teuChg": -1100,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2880,
+          "feu": 3600,
+          "teuChg": 780,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202604",
+          "teu": 3100,
+          "feu": 4000,
+          "teuChg": 220,
+          "feuChg": 400
+        },
+        {
+          "yearMon": "202605",
+          "teu": 3300,
+          "feu": 4200,
+          "teuChg": 200,
+          "feuChg": 200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 5000,
+          "feu": 6150,
+          "teuChg": 1700,
+          "feuChg": 1950
+        },
+        {
+          "yearMon": "202607",
+          "teu": 7500,
+          "feu": 9500,
+          "teuChg": 2500,
+          "feuChg": 3350
+        },
+        {
+          "yearMon": "202608",
+          "teu": 9400,
+          "feu": 11000,
+          "teuChg": 1900,
+          "feuChg": 1500
+        },
+        {
+          "yearMon": "202609",
+          "teu": 9300,
+          "feu": 11300,
+          "teuChg": -100,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 11000,
+          "feu": 11900,
+          "teuChg": 1700,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 9000,
+          "feu": 10000,
+          "teuChg": -2000,
+          "feuChg": -1900
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "서배너",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
+          "yearMon": "202511",
+          "teu": 3900,
+          "feu": 4300,
+          "teuChg": null,
+          "feuChg": null
+        },
+        {
+          "yearMon": "202512",
+          "teu": 2400,
+          "feu": 2950,
+          "teuChg": -1500,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202601",
+          "teu": 3200,
+          "feu": 3950,
+          "teuChg": 800,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202602",
+          "teu": 2100,
+          "feu": 2600,
+          "teuChg": -1100,
+          "feuChg": -1350
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2880,
+          "feu": 3600,
+          "teuChg": 780,
+          "feuChg": 1000
+        },
+        {
+          "yearMon": "202604",
+          "teu": 3100,
+          "feu": 4000,
+          "teuChg": 220,
+          "feuChg": 400
+        },
+        {
+          "yearMon": "202605",
+          "teu": 3300,
+          "feu": 4200,
+          "teuChg": 200,
+          "feuChg": 200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 5000,
+          "feu": 6150,
+          "teuChg": 1700,
+          "feuChg": 1950
+        },
+        {
+          "yearMon": "202607",
+          "teu": 7500,
+          "feu": 9500,
+          "teuChg": 2500,
+          "feuChg": 3350
+        },
+        {
+          "yearMon": "202608",
+          "teu": 9400,
+          "feu": 11000,
+          "teuChg": 1900,
+          "feuChg": 1500
+        },
+        {
+          "yearMon": "202609",
+          "teu": 9300,
+          "feu": 11300,
+          "teuChg": -100,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 11000,
+          "feu": 11900,
+          "teuChg": 1700,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 9000,
+          "feu": 10000,
+          "teuChg": -2000,
+          "feuChg": -1900
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "오클랜드(미국)",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
+          "yearMon": "202511",
+          "teu": 2300,
+          "feu": 3300,
+          "teuChg": null,
+          "feuChg": null
+        },
+        {
+          "yearMon": "202512",
+          "teu": 1600,
+          "feu": 2000,
+          "teuChg": -700,
+          "feuChg": -1300
+        },
+        {
+          "yearMon": "202601",
+          "teu": 2500,
+          "feu": 3100,
+          "teuChg": 900,
+          "feuChg": 1100
+        },
+        {
+          "yearMon": "202602",
+          "teu": 1650,
+          "feu": 1850,
+          "teuChg": -850,
+          "feuChg": -1250
+        },
+        {
+          "yearMon": "202603",
+          "teu": 2300,
+          "feu": 2860,
+          "teuChg": 650,
+          "feuChg": 1010
+        },
+        {
+          "yearMon": "202604",
+          "teu": 2900,
+          "feu": 3100,
+          "teuChg": 600,
+          "feuChg": 240
+        },
+        {
+          "yearMon": "202605",
+          "teu": 2400,
+          "feu": 2900,
+          "teuChg": -500,
+          "feuChg": -200
+        },
+        {
+          "yearMon": "202606",
+          "teu": 3960,
+          "feu": 4950,
+          "teuChg": 1560,
+          "feuChg": 2050
+        },
+        {
+          "yearMon": "202607",
+          "teu": 6000,
+          "feu": 7550,
+          "teuChg": 2040,
+          "feuChg": 2600
+        },
+        {
+          "yearMon": "202608",
+          "teu": 6200,
+          "feu": 7600,
+          "teuChg": 200,
+          "feuChg": 50
+        },
+        {
+          "yearMon": "202609",
+          "teu": 6400,
+          "feu": 7900,
+          "teuChg": 200,
+          "feuChg": 300
+        },
+        {
+          "yearMon": "202610",
+          "teu": 6700,
+          "feu": 8500,
+          "teuChg": 300,
+          "feuChg": 600
+        },
+        {
+          "yearMon": "202611",
+          "teu": 6900,
+          "feu": 8500,
+          "teuChg": 200,
+          "feuChg": 0
+        }
+      ]
+    },
+    {
+      "originName": "부산",
+      "destName": "시카고",
+      "regionName": "북미",
+      "indices": [
+        {
+          "yearMon": "202511",
+          "radis": 1528,
+          "naIndex": 3500,
+          "euIndex": 2310,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202512",
+          "radis": 1253,
+          "naIndex": 2190,
+          "euIndex": 2685,
+          "asiaIndex": 355
+        },
+        {
+          "yearMon": "202601",
+          "radis": 1651,
+          "naIndex": 3230,
+          "euIndex": 3440,
+          "asiaIndex": 370
+        },
+        {
+          "yearMon": "202602",
+          "radis": 1464,
+          "naIndex": 2940,
+          "euIndex": 3065,
+          "asiaIndex": 330
+        },
+        {
+          "yearMon": "202603",
+          "radis": 1556,
+          "naIndex": 3008,
+          "euIndex": 4130,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202604",
+          "radis": 1888,
+          "naIndex": 3280,
+          "euIndex": 3215,
+          "asiaIndex": 358
+        },
+        {
+          "yearMon": "202605",
+          "radis": 1780,
+          "naIndex": 3160,
+          "euIndex": 2600,
+          "asiaIndex": 343
+        },
+        {
+          "yearMon": "202606",
+          "radis": 2631,
+          "naIndex": 5210,
+          "euIndex": 5040,
+          "asiaIndex": 347
+        },
+        {
+          "yearMon": "202607",
+          "radis": 3760,
+          "naIndex": 8920,
+          "euIndex": 6100,
+          "asiaIndex": 428
+        },
+        {
+          "yearMon": "202608",
+          "radis": 3569,
+          "naIndex": 8280,
+          "euIndex": 5680,
+          "asiaIndex": 283
+        },
+        {
+          "yearMon": "202609",
+          "radis": 3404,
+          "naIndex": 8580,
+          "euIndex": 4440,
+          "asiaIndex": 298
+        },
+        {
+          "yearMon": "202610",
+          "radis": 3545,
+          "naIndex": 9180,
+          "euIndex": 3890,
+          "asiaIndex": 364
+        },
+        {
+          "yearMon": "202611",
+          "radis": 3501,
+          "naIndex": 8800,
+          "euIndex": 4270,
+          "asiaIndex": 392
+        }
+      ],
+      "rates": [
+        {
           "yearMon": "202511",
           "teu": 4500,
           "feu": 5600,
-          "teuChg": 1200,
-          "feuChg": 1700
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -254,13 +1626,6 @@
       "regionName": "북미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -354,18 +1719,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3300,
-          "feu": 3900,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4500,
           "feu": 5600,
-          "teuChg": 1200,
-          "feuChg": 1700
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -459,13 +1817,6 @@
       "regionName": "북미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -559,18 +1910,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3300,
-          "feu": 3900,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4500,
           "feu": 5600,
-          "teuChg": 1200,
-          "feuChg": 1700
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -664,13 +2008,6 @@
       "regionName": "북미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -764,18 +2101,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2300,
           "feu": 3300,
-          "teuChg": 1000,
-          "feuChg": 1700
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -869,13 +2199,6 @@
       "regionName": "북미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -969,18 +2292,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3100,
-          "feu": 3600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4400,
           "feu": 5500,
-          "teuChg": 1300,
-          "feuChg": 1900
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -1074,13 +2390,6 @@
       "regionName": "북미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -1174,18 +2483,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3100,
-          "feu": 3600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4400,
           "feu": 5500,
-          "teuChg": 1300,
-          "feuChg": 1900
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -1279,13 +2581,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -1379,18 +2674,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1250,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2000,
           "feu": 2400,
-          "teuChg": 750,
-          "feuChg": 800
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -1484,13 +2772,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -1584,18 +2865,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2300,
-          "feu": 2400,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2950,
           "feu": 3100,
-          "teuChg": 650,
-          "feuChg": 700
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -1689,13 +2963,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -1789,18 +3056,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2950,
           "feu": 3100,
-          "teuChg": 650,
-          "feuChg": 600
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -1894,13 +3154,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -1994,18 +3247,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2950,
           "feu": 3100,
-          "teuChg": 650,
-          "feuChg": 600
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -2099,13 +3345,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -2199,18 +3438,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1250,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2000,
           "feu": 2400,
-          "teuChg": 750,
-          "feuChg": 800
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -2304,13 +3536,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -2404,18 +3629,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1250,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2000,
           "feu": 2400,
-          "teuChg": 750,
-          "feuChg": 800
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -2509,13 +3727,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -2609,18 +3820,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2700,
-          "feu": 3100,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4050,
           "feu": 4600,
-          "teuChg": 1350,
-          "feuChg": 1500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -2714,13 +3918,6 @@
       "regionName": "중남미",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -2814,18 +4011,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2400,
-          "feu": 3000,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3400,
           "feu": 3600,
-          "teuChg": 1000,
-          "feuChg": 600
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -2919,13 +4109,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -3019,18 +4202,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1500,
           "feu": 2100,
-          "teuChg": 300,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -3124,13 +4300,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -3224,18 +4393,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1500,
           "feu": 2100,
-          "teuChg": 300,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -3329,13 +4491,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -3429,18 +4584,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1500,
           "feu": 2100,
-          "teuChg": 300,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -3534,13 +4682,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -3634,18 +4775,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1500,
           "feu": 2100,
-          "teuChg": 300,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -3739,13 +4873,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -3839,18 +4966,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1500,
           "feu": 2100,
-          "teuChg": 300,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -3944,13 +5064,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -4044,18 +5157,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1750,
-          "feu": 2150,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2200,
           "feu": 2900,
-          "teuChg": 450,
-          "feuChg": 750
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -4149,13 +5255,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -4249,18 +5348,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1750,
-          "feu": 2150,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2200,
           "feu": 2900,
-          "teuChg": 450,
-          "feuChg": 750
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -4354,13 +5446,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -4454,18 +5539,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1750,
-          "feu": 2150,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2200,
           "feu": 3000,
-          "teuChg": 450,
-          "feuChg": 850
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -4559,13 +5637,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -4659,18 +5730,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1700,
-          "feu": 2100,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2250,
           "feu": 2600,
-          "teuChg": 550,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -4764,13 +5828,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -4864,18 +5921,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1700,
-          "feu": 2100,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2250,
           "feu": 2600,
-          "teuChg": 550,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -4969,13 +6019,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -5069,18 +6112,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1700,
-          "feu": 2100,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2250,
           "feu": 3100,
-          "teuChg": 550,
-          "feuChg": 1000
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -5174,13 +6210,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -5274,18 +6303,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1700,
-          "feu": 2100,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2500,
           "feu": 2900,
-          "teuChg": 800,
-          "feuChg": 800
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -5379,13 +6401,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -5479,18 +6494,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1500,
-          "feu": 2300,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1900,
           "feu": 3250,
-          "teuChg": 400,
-          "feuChg": 950
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -5584,13 +6592,6 @@
       "regionName": "유럽",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -5684,18 +6685,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1500,
-          "feu": 2300,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2100,
           "feu": 3400,
-          "teuChg": 600,
-          "feuChg": 1100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -5789,13 +6783,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -5889,18 +6876,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 550,
           "feu": 850,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 550,
-          "feu": 850,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -5994,13 +6974,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -6094,18 +7067,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 400,
-          "feu": 650,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 450,
           "feu": 800,
-          "teuChg": 50,
-          "feuChg": 150
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -6199,13 +7165,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -6299,18 +7258,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 400,
           "feu": 650,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 400,
-          "feu": 650,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -6397,18 +7349,11 @@
           "feuChg": -100
         },
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 400,
           "feu": 650,
           "teuChg": -250,
           "feuChg": -550
-        },
-        {
-          "yearMon": "202511",
-          "teu": 400,
-          "feu": 650,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -6502,13 +7447,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -6602,18 +7540,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 350,
-          "feu": 650,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 350,
           "feu": 700,
-          "teuChg": 0,
-          "feuChg": 50
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -6707,13 +7638,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -6807,18 +7731,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 250,
           "feu": 450,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 250,
-          "feu": 450,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -6912,13 +7829,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -7012,18 +7922,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 150,
-          "feu": 250,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 100,
           "feu": 150,
-          "teuChg": -50,
-          "feuChg": -100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -7117,13 +8020,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -7217,18 +8113,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 500,
           "feu": 850,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 500,
-          "feu": 850,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -7322,13 +8211,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -7422,18 +8304,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 500,
           "feu": 850,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 500,
-          "feu": 850,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -7527,13 +8402,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -7627,18 +8495,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 650,
           "feu": 1200,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 650,
-          "feu": 1200,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -7732,13 +8593,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -7832,18 +8686,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 500,
           "feu": 800,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 500,
-          "feu": 800,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -7937,13 +8784,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -8037,18 +8877,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 500,
           "feu": 900,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 500,
-          "feu": 900,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -8142,13 +8975,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -8242,18 +9068,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 250,
           "feu": 350,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 250,
-          "feu": 350,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -8347,13 +9166,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -8447,18 +9259,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 250,
           "feu": 350,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 250,
-          "feu": 350,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -8552,13 +9357,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -8652,18 +9450,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 750,
-          "feu": 1350,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 650,
           "feu": 1200,
-          "teuChg": -100,
-          "feuChg": -150
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -8757,13 +9548,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -8857,18 +9641,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 450,
-          "feu": 850,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 550,
           "feu": 950,
-          "teuChg": 100,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -8962,13 +9739,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -9062,18 +9832,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1250,
-          "feu": 1900,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1500,
           "feu": 1900,
-          "teuChg": 250,
-          "feuChg": 0
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -9167,13 +9930,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -9267,18 +10023,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1700,
-          "feu": 2000,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1900,
           "feu": 2100,
-          "teuChg": 200,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -9372,13 +10121,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -9472,18 +10214,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1400,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1250,
           "feu": 1600,
-          "teuChg": 50,
-          "feuChg": 200
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -9577,13 +10312,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -9677,18 +10405,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2500,
-          "feu": 3900,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2850,
           "feu": 4380,
-          "teuChg": 350,
-          "feuChg": 480
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -9782,13 +10503,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -9882,18 +10596,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1350,
-          "feu": 1550,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1300,
           "feu": 1600,
-          "teuChg": -50,
-          "feuChg": 50
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -9987,13 +10694,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -10087,18 +10787,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1400,
-          "feu": 1700,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1650,
           "feu": 2000,
-          "teuChg": 250,
-          "feuChg": 300
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -10192,13 +10885,6 @@
       "regionName": "아시아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -10292,18 +10978,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1250,
-          "feu": 1550,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1600,
           "feu": 1800,
-          "teuChg": 350,
-          "feuChg": 250
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -10397,13 +11076,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -10497,18 +11169,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 200,
           "feu": 300,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 200,
-          "feu": 300,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -10602,13 +11267,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -10702,18 +11360,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 200,
           "feu": 300,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 200,
-          "feu": 300,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -10807,13 +11458,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -10907,18 +11551,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 200,
           "feu": 300,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 200,
-          "feu": 300,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -11012,13 +11649,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -11112,18 +11742,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 200,
           "feu": 300,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 200,
-          "feu": 300,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -11217,13 +11840,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -11317,18 +11933,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 200,
           "feu": 300,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 200,
-          "feu": 300,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -11422,13 +12031,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -11522,18 +12124,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 50,
           "feu": 100,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 50,
-          "feu": 100,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -11627,13 +12222,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -11727,18 +12315,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 750,
           "feu": 1500,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 750,
-          "feu": 1500,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -11819,13 +12400,6 @@
         },
         {
           "yearMon": "202611",
-          "teu": 750,
-          "feu": 1500,
-          "teuChg": 0,
-          "feuChg": 0
-        },
-        {
-          "yearMon": "202510",
           "teu": 750,
           "feu": 1500,
           "teuChg": 0,
@@ -11930,13 +12504,6 @@
       "regionName": "일본",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -12030,18 +12597,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 450,
           "feu": 900,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 450,
-          "feu": 900,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -12128,18 +12688,11 @@
           "feuChg": 0
         },
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 450,
           "feu": 900,
           "teuChg": -150,
           "feuChg": -300
-        },
-        {
-          "yearMon": "202511",
-          "teu": 450,
-          "feu": 900,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -12232,13 +12785,6 @@
       "destName": "하카타(Ferry)",
       "regionName": "일본",
       "indices": [
-        {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
         {
           "yearMon": "202511",
           "radis": 1528,
@@ -12339,13 +12885,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -12439,18 +12978,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 50,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 50,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -12544,13 +13076,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -12644,18 +13169,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 50,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 50,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -12749,13 +13267,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -12849,18 +13360,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 50,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 50,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -12954,13 +13458,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -13054,18 +13551,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 50,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 50,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -13159,13 +13649,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -13259,18 +13742,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 250,
           "feu": 450,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 250,
-          "feu": 450,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -13364,13 +13840,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -13464,18 +13933,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 250,
           "feu": 450,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 250,
-          "feu": 450,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -13569,13 +14031,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -13669,18 +14124,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 50,
-          "feu": 100,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 100,
           "feu": 450,
-          "teuChg": 50,
-          "feuChg": 350
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -13774,13 +14222,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -13874,18 +14315,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 100,
           "feu": 150,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 100,
-          "feu": 150,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -13979,13 +14413,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -14079,18 +14506,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 52,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 52,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -14184,13 +14604,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -14284,18 +14697,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 50,
           "feu": 100,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 50,
-          "feu": 100,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -14389,13 +14795,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -14489,18 +14888,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 50,
           "feu": 100,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 50,
-          "feu": 100,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -14594,13 +14986,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -14694,18 +15079,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 60,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 60,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -14799,13 +15177,6 @@
       "regionName": "중국",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -14899,18 +15270,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 30,
           "feu": 50,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 30,
-          "feu": 50,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -15004,13 +15368,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -15104,18 +15461,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3100,
-          "feu": 3900,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3400,
           "feu": 4300,
-          "teuChg": 300,
-          "feuChg": 400
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -15209,13 +15559,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -15309,18 +15652,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3100,
-          "feu": 3900,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3500,
           "feu": 4300,
-          "teuChg": 400,
-          "feuChg": 400
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -15414,13 +15750,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -15514,18 +15843,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3000,
-          "feu": 4000,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3100,
           "feu": 4500,
-          "teuChg": 100,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -15619,13 +15941,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -15719,18 +16034,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2900,
-          "feu": 3800,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3300,
           "feu": 4300,
-          "teuChg": 400,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -15824,13 +16132,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -15924,18 +16225,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3200,
-          "feu": 4200,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3400,
           "feu": 5000,
-          "teuChg": 200,
-          "feuChg": 800
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -16029,13 +16323,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -16129,18 +16416,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2800,
-          "feu": 3800,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3300,
           "feu": 4200,
-          "teuChg": 500,
-          "feuChg": 400
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -16234,13 +16514,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -16334,18 +16607,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3100,
-          "feu": 4500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3400,
           "feu": 5000,
-          "teuChg": 300,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -16439,13 +16705,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -16539,18 +16798,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3500,
-          "feu": 5300,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3700,
           "feu": 5600,
-          "teuChg": 200,
-          "feuChg": 300
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -16644,13 +16896,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -16744,18 +16989,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 2200,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2700,
           "feu": 3800,
-          "teuChg": 1500,
-          "feuChg": 1600
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -16849,13 +17087,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -16949,18 +17180,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3600,
           "feu": 4800,
-          "teuChg": 2300,
-          "feuChg": 2300
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -17054,13 +17278,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -17154,18 +17371,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4000,
           "feu": 5600,
-          "teuChg": 2700,
-          "feuChg": 3100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -17259,13 +17469,6 @@
       "regionName": "아프리카",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -17359,18 +17562,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4400,
           "feu": 6100,
-          "teuChg": 3100,
-          "feuChg": 3600
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -17464,13 +17660,6 @@
       "regionName": "오세아니아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -17564,18 +17753,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1400,
           "feu": 2600,
-          "teuChg": 100,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -17669,13 +17851,6 @@
       "regionName": "오세아니아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -17769,18 +17944,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1400,
           "feu": 2600,
-          "teuChg": 100,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -17874,13 +18042,6 @@
       "regionName": "오세아니아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -17974,18 +18135,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1300,
-          "feu": 2500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1400,
           "feu": 2600,
-          "teuChg": 100,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -18079,13 +18233,6 @@
       "regionName": "오세아니아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -18179,18 +18326,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 2200,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1200,
           "feu": 2300,
-          "teuChg": 0,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -18284,13 +18424,6 @@
       "regionName": "오세아니아",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -18384,18 +18517,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 1100,
           "feu": 2100,
           "teuChg": null,
           "feuChg": null
-        },
-        {
-          "yearMon": "202511",
-          "teu": 1100,
-          "feu": 2100,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -18482,18 +18608,11 @@
           "feuChg": 400
         },
         {
-          "yearMon": "202510",
+          "yearMon": "202511",
           "teu": 1100,
           "feu": 2100,
           "teuChg": -1800,
           "feuChg": -3300
-        },
-        {
-          "yearMon": "202511",
-          "teu": 1100,
-          "feu": 2100,
-          "teuChg": 0,
-          "feuChg": 0
         },
         {
           "yearMon": "202512",
@@ -18587,13 +18706,6 @@
       "regionName": "중동",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -18687,18 +18799,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 950,
-          "feu": 1300,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1400,
           "feu": 1700,
-          "teuChg": 450,
-          "feuChg": 400
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -18785,13 +18890,6 @@
       "regionName": "중동",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -18885,18 +18983,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2550,
-          "feu": 3500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2950,
           "feu": 4000,
-          "teuChg": 400,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -18976,13 +19067,6 @@
       "regionName": "중동",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -19076,18 +19160,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1100,
-          "feu": 1500,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1450,
           "feu": 1750,
-          "teuChg": 350,
-          "feuChg": 250
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -19174,13 +19251,6 @@
       "regionName": "중동",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -19274,18 +19344,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1400,
-          "feu": 1950,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1800,
           "feu": 2250,
-          "teuChg": 400,
-          "feuChg": 300
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -19371,13 +19434,6 @@
       "destName": "반다르아바스",
       "regionName": "중동",
       "indices": [
-        {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
         {
           "yearMon": "202511",
           "radis": 1528,
@@ -19478,13 +19534,6 @@
       "regionName": "중동",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -19578,18 +19627,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 1200,
-          "feu": 1600,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1700,
           "feu": 2100,
-          "teuChg": 500,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -19676,13 +19718,6 @@
       "regionName": "러시아/CIS",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -19776,18 +19811,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 800,
-          "feu": 1000,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 1000,
           "feu": 1200,
-          "teuChg": 200,
-          "feuChg": 200
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202603",
@@ -19846,13 +19874,6 @@
       "regionName": "러시아/CIS",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -19946,18 +19967,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3700,
-          "feu": 5050,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 4100,
           "feu": 5500,
-          "teuChg": 400,
-          "feuChg": 450
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -20044,18 +20058,11 @@
           "feuChg": 0
         },
         {
-          "yearMon": "202510",
-          "teu": 3700,
-          "feu": 5050,
-          "teuChg": -1000,
-          "feuChg": -2550
-        },
-        {
           "yearMon": "202511",
           "teu": 4100,
           "feu": 5500,
-          "teuChg": 400,
-          "feuChg": 450
+          "teuChg": -600,
+          "feuChg": -2100
         },
         {
           "yearMon": "202512",
@@ -20149,13 +20156,6 @@
       "regionName": "러시아/CIS",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -20249,18 +20249,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3500,
-          "feu": 4400,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3900,
           "feu": 4900,
-          "teuChg": 400,
-          "feuChg": 500
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -20354,13 +20347,6 @@
       "regionName": "러시아/CIS",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -20454,18 +20440,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 2200,
-          "feu": 3200,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 2300,
           "feu": 3300,
-          "teuChg": 100,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -20559,13 +20538,6 @@
       "regionName": "러시아/CIS",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -20659,18 +20631,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 3200,
-          "feu": 5000,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 3300,
           "feu": 5100,
-          "teuChg": 100,
-          "feuChg": 100
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
@@ -20764,13 +20729,6 @@
       "regionName": "러시아/CIS",
       "indices": [
         {
-          "yearMon": "202510",
-          "radis": 991,
-          "naIndex": 1780,
-          "euIndex": 1758,
-          "asiaIndex": 350
-        },
-        {
           "yearMon": "202511",
           "radis": 1528,
           "naIndex": 3500,
@@ -20864,18 +20822,11 @@
       ],
       "rates": [
         {
-          "yearMon": "202510",
-          "teu": 4900,
-          "feu": 5950,
-          "teuChg": null,
-          "feuChg": null
-        },
-        {
           "yearMon": "202511",
           "teu": 5100,
           "feu": 6300,
-          "teuChg": 200,
-          "feuChg": 350
+          "teuChg": null,
+          "feuChg": null
         },
         {
           "yearMon": "202512",
