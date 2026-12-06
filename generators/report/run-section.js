@@ -262,6 +262,12 @@ async function main() {
         items_count:  items.length,
       });
       console.log(`✅ [${sec.id}] 저장: ${saved}\n`);
+      // 생성 입력(기사·factText) 원문을 같은 디렉터리에 얼린다 ★
+      // Landbridge 처럼 생성 때만 긁고 DB 에 남지 않는 소스는, 검증자가 대조할 원문이
+      // 없어 실재하는 수치도 '창작'으로 판정했다(2026-12 호르고스 ▲12.0%·960TEU).
+      if (result.sourcePrompt) {
+        fs.writeFileSync(path.join(OUT_DIR, `sources-${sec.id}.md`), result.sourcePrompt + '\n', 'utf-8');
+      }
       priorDigests.push(extractDigest(result.text, sec.title));   // 다음 섹션 dedup용 누적
       generated++;
     } catch (err) {

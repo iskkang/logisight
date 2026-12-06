@@ -13,7 +13,7 @@ const SECTIONS = require('./sections.config');
 const { parseFrontmatter } = require('./lib/section-runner');
 const { normalizeMonthlyReportMarkdown } = require('./lib/report-style-normalizer');
 const { resolveMonth } = require('./lib/report-month');
-const { saveGrounding } = require('./lib/derived-grounding');
+const { saveGrounding, groundingPath } = require('./lib/derived-grounding');
 
 const TODAY    = new Date().toISOString().slice(0, 10);
 const MONTH    = resolveMonth(process.argv.slice(2), new Date());
@@ -119,7 +119,11 @@ async function main() {
   // 실시간 혼잡도 때문에 통과했던 리포트가 한 달 뒤 저절로 실패한다 —— 2026-09호가
   // 9/7 critical 0 에서 10/6 critical 3 으로 뒤집힌 이유다.
   // 실패해도 병합은 끝난 것으로 본다. 스냅샷이 없으면 검증이 재계산으로 물러난다.
-  try {
+  // --keep-grounding: 초안 수정(repair-report.js) 뒤 재조립할 때 쓴다. 본문 몇 문장을 고쳤다고
+  // 근거를 '지금' 값으로 다시 얼리면, 생성 시점 근거와 어긋나 위 문제가 그대로 재현된다.
+  const keepGrounding = process.argv.includes('--keep-grounding') && fs.existsSync(groundingPath(MONTH));
+  if (keepGrounding) console.log('   근거 스냅샷: 기존 파일 유지(--keep-grounding)');
+  else try {
     const saved = await saveGrounding(MONTH);
     console.log(saved ? `   근거 스냅샷: ${saved}` : '   근거 스냅샷: (파생 지표 없음 — 생략)');
   } catch (e) {

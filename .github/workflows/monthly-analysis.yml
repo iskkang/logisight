@@ -88,13 +88,16 @@ jobs:
           SUPABASE_URL:              ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
 
-      - name: 초안 QA + 에디터 브리프 (검수 창용 — 실패해도 초안 커밋은 진행)
+      # 초안 QA → critical 자동 수정 → 재조립 → 재검증 (최대 2회) ★
+      # 2026-12호는 3일에 critical 이 찍혔는데 고치는 단계가 없어 6일 발행에서 다섯 번 막혔다.
+      # 여기서 고쳐 두면 발행일 검증은 확인만 한다. 남은 critical 은 editor-brief.md 로 넘어간다.
+      - name: 초안 QA + 자동 수정 (실패해도 초안 커밋은 진행)
         if: always()
         env:
           ANTHROPIC_API_KEY:         ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL:              ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: node generators/report/verify-report.js || echo "::warning::초안 QA critical 존재 — editor-brief.md 확인 후 5일 발행 전 수정 권고"
+        run: bash scripts/monthly-qa-repair.sh || true
 
       - name: Commit draft (검수용 — 발행은 monthly-report-publish 수동 트리거)
         if: always()

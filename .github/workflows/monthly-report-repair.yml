@@ -1,0 +1,49 @@
+name: Monthly Report QA Repair
+
+# 초안 QA → critical 자동 수정 → 재조립 → 재검증을 수동으로 돌린다.
+# 월간 생성(monthly-analysis.yml)은 같은 스크립트를 초안 직후 자동으로 돌린다.
+# 이 워크플로는 이미 만들어진 초안을 다시 손볼 때 쓴다(섹션 재생성은 하지 않는다).
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: '대상 월 (YYYY-MM)'
+        required: true
+
+concurrency:
+  group: monthly-report-publish
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22', cache: 'npm' }
+      - run: npm ci
+
+      - name: QA + 자동 수정
+        id: qa
+        env:
+          ANTHROPIC_API_KEY:         ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL:              ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: bash scripts/monthly-qa-repair.sh "${{ inputs.month }}"
+
+      - name: 수정분 커밋
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add content/drafts/monthly-analysis-*.md content/monthly-report/**/*.md
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -m "chore(monthly): QA repair ${{ inputs.month }}"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then exit 0; fi
+            echo "push attempt $i failed — retrying"; sleep 5
+          done
+          exit 1

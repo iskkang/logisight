@@ -31,6 +31,8 @@ const FORECASTS_PATH = path.join(OUT_DIR, 'forecasts.json');
 const PREV_FORECASTS_PATH = path.resolve(
   __dirname, `../../content/monthly-report/${prevMonthOf(MONTH)}/forecasts.json`);
 const STYLE_PATH     = path.resolve(__dirname, 'MONTHLY_REPORT_STYLE.md');
+const FINDINGS_PATH  = path.join(OUT_DIR, 'qa-findings.json');   // repair-report.js 입력
+const SECTIONS       = require('./sections.config');
 
 function loadDraft() {
   if (!fs.existsSync(DRAFT_PATH)) {
@@ -94,8 +96,59 @@ function buildAdversarialSystemPrompt(qualityContract) {
 생성 시 주입된 뉴스 기사에서 온 것으로, 문서 내 표와의 대조 대상이 아니다 — 표·주입 데이터에
 없다는 이유만으로 창작 판정하지 마라(기관 귀속 없이 단정한 수치만 창작 후보).
 
+[생성 원천] 블록이 있으면, 그것은 이 섹션을 쓸 때 생성 모델이 받은 기사·데이터 원문이다.
+본문 수치가 원천에 있으면 창작이 아니다 — 다만 기사 수치인데 문장에 출처 기관이 없으면 warn("출처 명시 필요").
+원천에도 표·주입 근거에도 없는 수치만 critical 창작이다. 원천의 수치를 다른 대상·기간으로 옮겨 쓴 것도 critical.
+
+★ 판정 대상 섹션의 문제를 빠짐없이 **전부** 나열하라. 개수 상한은 없다. 가장 심각한 몇 개만 고르지 마라 —
+이 목록에 빠진 문제는 발행 전에 고칠 기회가 없다. 같은 유형이라도 문장마다 따로 적는다.
+
 findings JSON만 출력: [{"severity":"critical"|"warn","rule":"...","claim":"...","why":"..."}]
+claim 은 본문에서 그대로 복사한 원문 구절(20~80자, 수정 위치를 찾을 수 있게)로 쓴다.
 발견 사항이 없으면 빈 배열 []만 출력하라. JSON 외 설명·코드펜스·서두 문구 없이 출력하라.`;
+}
+
+// ■ 섹션별 전수 검증 ★
+// 예전에는 500줄 전문을 한 번에 넣고 "문제를 찾아라"만 했다. 모델은 눈에 띄는 2~5건만
+// 골라냈고, 고를 때마다 표본이 달랐다. 2026-12호는 고치고 다시 돌릴 때마다 새 critical
+// 2건이 나와 다섯 번 막혔다. 섹션 단위로 쪼개 전부 나열하게 하면 한 번에 목록이 나온다.
+//
+// 조립본의 "## NN." 정본 제목(assemble 이 붙인다)으로 나눈다.
+function splitDraftBySection(draftMd) {
+  const marks = [...draftMd.matchAll(/^## (\d{2})\. [^\n]*$/gm)];
+  return marks.map((m, i) => {
+    const end = i + 1 < marks.length ? marks[i + 1].index : draftMd.length;
+    const sec = SECTIONS.find(x => x.title && x.title.startsWith(`${m[1]}.`));
+    return { id: sec ? sec.id : `s${m[1]}`, title: m[0].slice(3), text: draftMd.slice(m.index, end) };
+  });
+}
+
+// run-section.js 가 얼려 둔 생성 입력 원문(기사·factText). 이전 호에는 없다.
+function loadSectionSources(id) {
+  const f = path.join(OUT_DIR, `sources-${id}.md`);
+  return fs.existsSync(f) ? fs.readFileSync(f, 'utf-8') : null;
+}
+
+function buildSectionCheckContent(part, draftMd, derivedGrounding) {
+  const blocks = [];
+  if (part.id === 'index') {
+    // 총론은 전 섹션 종합이라, 섹션 간 모순을 보려면 전문이 필요하다.
+    blocks.push(`[판정 대상] ${part.title} 섹션만 판정한다. 아래 전문은 다른 섹션과의 모순 대조용이다.\n\n${draftMd}`);
+  } else {
+    blocks.push(`[판정 대상] ${part.title}\n\n${part.text}`);
+  }
+  const src = loadSectionSources(part.id);
+  if (src) blocks.push(`[생성 원천 — 이 섹션 생성 시 모델이 받은 입력 원문]\n\n${src}`);
+  if (derivedGrounding) blocks.push(`[시스템 주입 근거 데이터 — 문서 표에는 없지만 생성 시 주입된 실측값. 본문이 이 수치를 인용한 것은 창작이 아님]\n\n${derivedGrounding}`);
+  return blocks.join('\n\n---\n\n');
+}
+
+async function mapLimit(list, limit, fn) {
+  const out = new Array(list.length);
+  let next = 0;
+  async function worker() { while (next < list.length) { const i = next++; out[i] = await fn(list[i]); } }
+  await Promise.all(Array.from({ length: Math.min(limit, list.length) }, worker));
+  return out;
 }
 
 // 코드펜스 스트립 + robust JSON parse. 파싱 실패 시 null(호출부에서 LLM 실패로 취급).
@@ -122,27 +175,34 @@ async function runAdversarialCheck(draftMd, derivedGrounding) {
   const Anthropic = require('@anthropic-ai/sdk');
   const client = new Anthropic({ apiKey: ANTHROPIC_KEY });
   const system = buildAdversarialSystemPrompt(loadQualityContract());
-  const userContent = derivedGrounding
-    ? `${draftMd}\n\n---\n\n[시스템 주입 근거 데이터 — 문서 표에는 없지만 생성 시 주입된 실측값. 본문이 이 수치를 인용한 것은 창작이 아님]\n\n${derivedGrounding}`
-    : draftMd;
-  // max_tokens 16000: claude-sonnet-5는 기본적으로 extended thinking을 쓰며, 이 리포트 전문(500줄+) 분량을
-  // 검증하는 thinking 자체가 수천 토큰을 소모함. 4000으로는 thinking만으로 예산이 소진되어 최종 텍스트가
-  // 비는 현상을 실측 확인(교신 실험) — 16000으로 상향해 실제 findings 출력을 확보.
-  const res = await client.messages.create({
-    model: 'claude-sonnet-5',
-    max_tokens: 32000,
-    system,
-    messages: [{ role: 'user', content: userContent }],
+  let parts = splitDraftBySection(draftMd);
+  if (!parts.length) parts = [{ id: 'all', title: '전체', text: draftMd }];
+
+  // max_tokens 32000: claude-sonnet-5는 thinking 이 max_tokens 를 함께 쓴다. 4000으로는 thinking만으로
+  // 예산이 소진되어 최종 텍스트가 비는 현상을 실측 확인 — 여유를 둔다.
+  const results = await mapLimit(parts, 3, async (part) => {
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const res = await client.messages.create({
+          model: 'claude-sonnet-5',
+          max_tokens: 32000,
+          system,
+          messages: [{ role: 'user', content: buildSectionCheckContent(part, draftMd, derivedGrounding) }],
+        });
+        const text = res.content.filter(b => b.type === 'text').map(b => b.text).join('\n');
+        const findings = parseFindingsJson(text);
+        console.log(`  [${part.id}] LLM 교차검증: stop=${res.stop_reason}, out=${res.usage?.output_tokens} tokens, findings=${findings ? findings.length : 'parse-fail'}`);
+        if (findings) return findings.map(f => ({ ...f, section: part.id }));
+        // 원인 추적용 — 파싱 실패한 원문을 남긴다(QA 디버그 전용)
+        try { fs.writeFileSync(path.join(OUT_DIR, `llm-raw-response-${part.id}.txt`), text); } catch (_) {}
+      } catch (e) {
+        console.warn(`⚠️  [${part.id}] LLM 호출 실패(${attempt}/2) — ${e.message}`);
+      }
+    }
+    // 이 섹션은 검증을 못 했다 — 조용히 통과시키지 않고 warn 으로 남긴다.
+    return [{ severity: 'warn', rule: 'LLM 검증 실패', claim: part.title, why: '이 섹션은 교차검증 응답을 받지 못했다 — 사람이 확인할 것', section: part.id }];
   });
-  console.log(`  LLM 교차검증 응답: stop=${res.stop_reason}, out=${res.usage?.output_tokens} tokens, blocks=${res.content.map(b => b.type).join(',')}`);
-  const text = res.content.filter(b => b.type === 'text').map(b => b.text).join('\n');
-  const findings = parseFindingsJson(text);
-  if (findings === null) {
-    // 원인 추적용 — 파싱 실패한 원문을 남긴다(레포 밖 산출물 아님, QA 디버그 전용)
-    const dump = path.join(__dirname, `../../content/monthly-report/${MONTH}/llm-raw-response.txt`);
-    try { fs.writeFileSync(dump, text); console.warn(`⚠️  LLM 원문 덤프: ${dump}`); } catch (_) {}
-  }
-  return findings;
+  return results.flat();
 }
 
 function countBySeverity(findings, severity) {
@@ -184,10 +244,10 @@ function buildQaReport({ month, generatedAt, model, lintFindings, llmFindings, l
   if (llmNote) {
     lines.push(llmNote);
   } else if ((llmFindings || []).length) {
-    lines.push('| 규칙 | 심각도 | 주장(발췌) | 사유 |');
-    lines.push('|---|---|---|---|');
+    lines.push('| 섹션 | 규칙 | 심각도 | 주장(발췌) | 사유 |');
+    lines.push('|---|---|---|---|---|');
     for (const f of llmFindings) {
-      lines.push(`| ${esc(f.rule)} | ${esc(f.severity)} | ${esc(f.claim)} | ${esc(f.why)} |`);
+      lines.push(`| ${esc(f.section)} | ${esc(f.rule)} | ${esc(f.severity)} | ${esc(f.claim)} | ${esc(f.why)} |`);
     }
   } else {
     lines.push('없음');
@@ -285,6 +345,7 @@ async function main() {
   const report = buildQaReport({ month: MONTH, generatedAt, model, lintFindings, llmFindings, llmNote });
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(QA_PATH, report, 'utf-8');
+  fs.writeFileSync(FINDINGS_PATH, JSON.stringify({ month: MONTH, generatedAt, lint: lintFindings, llm: llmFindings }, null, 2) + '\n', 'utf-8');
   fs.writeFileSync(BRIEF_PATH, buildEditorBrief({ month: MONTH, generatedAt, lintFindings, llmFindings }), 'utf-8');
   console.log(`📝 에디터 브리프 작성: ${BRIEF_PATH}`);
 
