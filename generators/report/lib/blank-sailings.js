@@ -46,7 +46,9 @@ function forecastWindow(drewry) {
   const m = String(drewry.sentence || '').match(
     /from\s+(week\s+[0-9]+\s+\([^)]+\))\s+to\s+(week\s+[0-9]+\s+\([^)]+\))/i,
   );
-  return m ? `${m[1]} to ${m[2]}` : `향후 ${drewry.horizon || 'N'}주`;
+  if (m) return `${m[1]} to ${m[2]}`;
+  // 기간을 못 읽었으면 'N주' 같은 자리표시자를 찍지 않는다 — 2026-12호 표에 '향후 N주'가 그대로 실렸다.
+  return drewry.horizon ? `향후 ${drewry.horizon}주` : '—';
 }
 
 function buildTable(data) {

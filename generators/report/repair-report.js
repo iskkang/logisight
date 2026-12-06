@@ -37,6 +37,7 @@ const SYSTEM = `너는 Logisight 월간 리포트의 발행 전 교정 편집자
 규칙:
 1. 지적된 문장만 고친다. 다른 문장·제목·표 행·[[STATS]]·[[CHART]] 마커는 건드리지 않는다.
 2. 근거 없는 수치는 지운다. [생성 원천]에 그 수치가 있으면 지우지 말고 문장 안에 출처(매체·기관명)를 밝힌다.
+   고유명사(지명·기업·노선명)는 원천과 다르게 바꾸지 않는다.
 3. 새 수치를 만들지 않는다. 계산·환산·추정 수치도 넣지 않는다.
 4. 방향·범위·비교 기준 오류는 표와 원천에 맞게 고치거나, 맞출 수 없으면 단정을 낮춘다("(추정)" 등).
 5. 잡보(계약 11조) 지적은 그 꼭지를 통째로 지울 수 있다 — 소제목 줄부터 다음 소제목 직전까지를 old 로, new 는 빈 문자열.
@@ -92,14 +93,19 @@ async function main() {
   for (const id of ids) {
     const sec = loadSectionFile(id);
     if (!sec) { console.warn(`⚠️  [${id}] 섹션 파일 없음 — 건너뜀`); continue; }
+    // 생성 원천이 없는 섹션은 고치지 않는다 ★
+    // 원천 없이 돌린 2026-12호 시험에서 모델은 대조할 근거가 없으니 지적된 수치를 거의 다
+    // 지웠고, 한 곳은 '쑤이펀허 동부통로'를 '중앙아시아 통로'로 바꿔 사실을 틀리게 만들었다.
+    // 원천이 있어야 '지울지·출처를 밝힐지'를 가릴 수 있다. 없으면 사람에게 넘긴다.
     const srcFile = path.join(SEC_DIR, `sources-${id}.md`);
-    const sources = fs.existsSync(srcFile) ? fs.readFileSync(srcFile, 'utf-8') : '';
+    if (!fs.existsSync(srcFile)) { console.warn(`⚠️  [${id}] 생성 원천(sources-${id}.md) 없음 — 자동 수정 안 함, 에디터 확인`); continue; }
+    const sources = fs.readFileSync(srcFile, 'utf-8');
     const { body } = parseFrontmatter(sec.raw);
 
     const user = [
       `[지적 사항 — ${id}]\n${bySection[id].join('\n')}`,
       `[섹션 원문]\n${body}`,
-      sources ? `[생성 원천 — 생성 시 모델이 받은 기사·데이터]\n${sources}` : '',
+      `[생성 원천 — 생성 시 모델이 받은 기사·데이터]\n${sources}`,
       grounding ? `[근거 스냅샷]\n${grounding}` : '',
     ].filter(Boolean).join('\n\n---\n\n');
 
