@@ -25,6 +25,11 @@ on:
       month:
         description: '대상 월 (YYYY-MM). 비우면 초안이 있고 미발행인 가장 오래된 달을 자동 선택'
         required: false
+      editor_override:
+        description: 'LLM 교차검증 critical을 편집자가 확인했으면 true — 기계 린트 critical은 통과 안 됨'
+        type: boolean
+        required: false
+        default: false
 
 concurrency:
   group: monthly-report-publish
@@ -104,6 +109,8 @@ jobs:
         env:
           MONTH: ${{ steps.m.outputs.month }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # 예약 실행(schedule)에서는 inputs 가 비어 있으므로 항상 'false'
+          QA_EDITOR_OVERRIDE: ${{ github.event_name == 'workflow_dispatch' && inputs.editor_override && 'true' || 'false' }}
         run: node generators/report/verify-report.js --month="$MONTH"
 
       - name: qa-report 업로드

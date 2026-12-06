@@ -293,6 +293,26 @@ async function main() {
 
   console.log(`\n📋 QA 리포트 작성: ${QA_PATH}`);
   console.log(`   critical: ${criticalTotal} | warn: ${warnTotal}`);
+  // ■ 편집자 확인 후 통과(override) ★
+  // 2026-12호는 수정·재실행을 4번 했는데 LLM 교차검증이 돌 때마다 새 critical을
+  // 2건씩 찾아냈다(표본이 매번 달라서). 기계 린트는 매번 0건이었다. 사람이 끝까지
+  // 막혀 있지 않도록, 수동 실행(workflow_dispatch)에서 editor_override=true 를 주면
+  // LLM critical 만 통과시킨다. 기계 린트 critical(금지 어미·표기 혼용 등)은 결정적이고
+  // 고치기 쉬우므로 override 로도 통과시키지 않는다. 판정 기록은 qa-report 에 남긴다.
+  const lintCritical = countBySeverity(lintFindings, 'critical');
+  const llmCritical  = countBySeverity(llmFindings, 'critical');
+  const override     = process.env.QA_EDITOR_OVERRIDE === 'true';
+  if (criticalTotal > 0 && override && lintCritical === 0) {
+    fs.appendFileSync(QA_PATH,
+      `\n## 편집자 확인 후 발행 (override)\n\n` +
+      `- 기계 린트 critical 0건, LLM 교차검증 critical ${llmCritical}건을 편집자가 확인 후 발행 승인.\n` +
+      `- 실행 시각: ${generatedAt}\n`, 'utf-8');
+    console.log(`⚠️  편집자 override — LLM critical ${llmCritical}건 확인 후 발행 진행`);
+    process.exit(0);
+  }
+  if (criticalTotal > 0 && override) {
+    console.log(`❌ override 불가 — 기계 린트 critical ${lintCritical}건은 먼저 고쳐야 함`);
+  }
   console.log(criticalTotal > 0 ? '❌ 발행 보류' : '✅ 발행 가능');
 
   process.exit(criticalTotal > 0 ? 1 : 0);
