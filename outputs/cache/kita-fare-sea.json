@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T23:47:43.970Z",
+  "fetchedAt": "2026-12-13T07:18:47.996Z",
   "routes": [
     {
       "originName": "부산",
@@ -96,6 +96,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -189,6 +196,13 @@
           "feu": 8500,
           "teuChg": 200,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5650,
+          "feu": 7050,
+          "teuChg": -1250,
+          "feuChg": -1450
         }
       ]
     },
@@ -287,6 +301,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -380,6 +401,13 @@
           "feu": 8500,
           "teuChg": 200,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5650,
+          "feu": 7050,
+          "teuChg": -1250,
+          "feuChg": -1450
         }
       ]
     },
@@ -478,6 +506,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -571,6 +606,13 @@
           "feu": 8500,
           "teuChg": 200,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5650,
+          "feu": 7050,
+          "teuChg": -1250,
+          "feuChg": -1450
         }
       ]
     },
@@ -669,6 +711,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -764,11 +813,18 @@
           "feuChg": -1900
         },
         {
+          "yearMon": "202612",
+          "teu": 8200,
+          "feu": 9000,
+          "teuChg": -800,
+          "feuChg": -1000
+        },
+        {
           "yearMon": "202511",
           "teu": 3900,
           "feu": 4300,
-          "teuChg": -5100,
-          "feuChg": -5700
+          "teuChg": -4300,
+          "feuChg": -4700
         },
         {
           "yearMon": "202512",
@@ -853,6 +909,13 @@
           "feu": 10000,
           "teuChg": -2000,
           "feuChg": -1900
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8200,
+          "feu": 9000,
+          "teuChg": -800,
+          "feuChg": -1000
         }
       ]
     },
@@ -951,6 +1014,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -1044,6 +1114,13 @@
           "feu": 10000,
           "teuChg": -2000,
           "feuChg": -1900
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8500,
+          "feu": 9500,
+          "teuChg": -500,
+          "feuChg": -500
         }
       ]
     },
@@ -1142,6 +1219,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -1235,6 +1319,13 @@
           "feu": 10000,
           "teuChg": -2000,
           "feuChg": -1900
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8200,
+          "feu": 9100,
+          "teuChg": -800,
+          "feuChg": -900
         }
       ]
     },
@@ -1333,6 +1424,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -1426,6 +1524,13 @@
           "feu": 8500,
           "teuChg": 200,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5650,
+          "feu": 7050,
+          "teuChg": -1250,
+          "feuChg": -1450
         }
       ]
     },
@@ -1524,6 +1629,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -1617,6 +1729,13 @@
           "feu": 11000,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8300,
+          "feu": 9800,
+          "teuChg": -900,
+          "feuChg": -1200
         }
       ]
     },
@@ -1715,6 +1834,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -1808,6 +1934,13 @@
           "feu": 11000,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 9400,
+          "feu": 11100,
+          "teuChg": 200,
+          "feuChg": 100
         }
       ]
     },
@@ -1906,6 +2039,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -1998,6 +2138,13 @@
           "teu": 9200,
           "feu": 11000,
           "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 9400,
+          "feu": 11000,
+          "teuChg": 200,
           "feuChg": 0
         }
       ]
@@ -2097,6 +2244,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -2190,6 +2344,13 @@
           "feu": 8500,
           "teuChg": 200,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5740,
+          "feu": 7200,
+          "teuChg": -1160,
+          "feuChg": -1300
         }
       ]
     },
@@ -2288,6 +2449,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -2381,6 +2549,13 @@
           "feu": 10800,
           "teuChg": -200,
           "feuChg": -200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8050,
+          "feu": 9400,
+          "teuChg": -950,
+          "feuChg": -1400
         }
       ]
     },
@@ -2479,6 +2654,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -2572,6 +2754,13 @@
           "feu": 10800,
           "teuChg": -200,
           "feuChg": -200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8050,
+          "feu": 9400,
+          "teuChg": -950,
+          "feuChg": -1400
         }
       ]
     },
@@ -2670,6 +2859,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -2763,6 +2959,13 @@
           "feu": 6000,
           "teuChg": 800,
           "feuChg": 400
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 5400,
+          "teuChg": -1000,
+          "feuChg": -600
         }
       ]
     },
@@ -2861,6 +3064,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -2954,6 +3164,13 @@
           "feu": 4500,
           "teuChg": -1350,
           "feuChg": -1500
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4500,
+          "feu": 4800,
+          "teuChg": 0,
+          "feuChg": 300
         }
       ]
     },
@@ -3052,6 +3269,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -3145,6 +3369,13 @@
           "feu": 4500,
           "teuChg": -1350,
           "feuChg": -1500
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4500,
+          "feu": 4800,
+          "teuChg": 0,
+          "feuChg": 300
         }
       ]
     },
@@ -3243,6 +3474,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -3336,6 +3574,13 @@
           "feu": 4500,
           "teuChg": -1350,
           "feuChg": -1500
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4500,
+          "feu": 4800,
+          "teuChg": 0,
+          "feuChg": 300
         }
       ]
     },
@@ -3434,6 +3679,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -3527,6 +3779,13 @@
           "feu": 6000,
           "teuChg": 800,
           "feuChg": 400
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 5400,
+          "teuChg": -1000,
+          "feuChg": -600
         }
       ]
     },
@@ -3625,6 +3884,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -3718,6 +3984,13 @@
           "feu": 6000,
           "teuChg": 800,
           "feuChg": 400
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 5400,
+          "teuChg": -1000,
+          "feuChg": -600
         }
       ]
     },
@@ -3816,6 +4089,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -3909,6 +4189,13 @@
           "feu": 7000,
           "teuChg": 800,
           "feuChg": 700
+        },
+        {
+          "yearMon": "202612",
+          "teu": 6200,
+          "feu": 6800,
+          "teuChg": -800,
+          "feuChg": -200
         }
       ]
     },
@@ -4007,6 +4294,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -4100,6 +4394,13 @@
           "feu": 7000,
           "teuChg": 1100,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 6200,
+          "feu": 6800,
+          "teuChg": -800,
+          "feuChg": -200
         }
       ]
     },
@@ -4198,6 +4499,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -4291,6 +4599,13 @@
           "feu": 4000,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5200,
+          "teuChg": 1100,
+          "feuChg": 1200
         }
       ]
     },
@@ -4389,6 +4704,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -4482,6 +4804,13 @@
           "feu": 4000,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5200,
+          "teuChg": 1100,
+          "feuChg": 1200
         }
       ]
     },
@@ -4580,6 +4909,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -4673,6 +5009,13 @@
           "feu": 4000,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5200,
+          "teuChg": 1100,
+          "feuChg": 1200
         }
       ]
     },
@@ -4771,6 +5114,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -4864,6 +5214,13 @@
           "feu": 4000,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5200,
+          "teuChg": 1100,
+          "feuChg": 1200
         }
       ]
     },
@@ -4962,6 +5319,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -5055,6 +5419,13 @@
           "feu": 4000,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5200,
+          "teuChg": 1100,
+          "feuChg": 1200
         }
       ]
     },
@@ -5153,6 +5524,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -5246,6 +5624,13 @@
           "feu": 5100,
           "teuChg": 700,
           "feuChg": 1000
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4400,
+          "feu": 6500,
+          "teuChg": 600,
+          "feuChg": 1400
         }
       ]
     },
@@ -5344,6 +5729,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -5437,6 +5829,13 @@
           "feu": 5100,
           "teuChg": 700,
           "feuChg": 1000
+        },
+        {
+          "yearMon": "202612",
+          "teu": 6100,
+          "feu": 7600,
+          "teuChg": 2300,
+          "feuChg": 2500
         }
       ]
     },
@@ -5535,6 +5934,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -5628,6 +6034,13 @@
           "feu": 5100,
           "teuChg": 700,
           "feuChg": 1000
+        },
+        {
+          "yearMon": "202612",
+          "teu": 6100,
+          "feu": 7600,
+          "teuChg": 2300,
+          "feuChg": 2500
         }
       ]
     },
@@ -5726,6 +6139,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -5819,6 +6239,13 @@
           "feu": 4700,
           "teuChg": 400,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 6500,
+          "teuChg": 1500,
+          "feuChg": 1800
         }
       ]
     },
@@ -5917,6 +6344,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -6010,6 +6444,13 @@
           "feu": 4700,
           "teuChg": 400,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 6500,
+          "teuChg": 1500,
+          "feuChg": 1800
         }
       ]
     },
@@ -6108,6 +6549,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -6201,6 +6649,13 @@
           "feu": 4700,
           "teuChg": 400,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 6500,
+          "teuChg": 1500,
+          "feuChg": 1800
         }
       ]
     },
@@ -6299,6 +6754,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -6392,6 +6854,13 @@
           "feu": 4700,
           "teuChg": 400,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5000,
+          "feu": 6500,
+          "teuChg": 1500,
+          "feuChg": 1800
         }
       ]
     },
@@ -6490,6 +6959,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -6583,6 +7059,13 @@
           "feu": 4200,
           "teuChg": -100,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5600,
+          "teuChg": 900,
+          "feuChg": 1400
         }
       ]
     },
@@ -6681,6 +7164,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -6774,6 +7264,13 @@
           "feu": 4200,
           "teuChg": -100,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 5600,
+          "teuChg": 900,
+          "feuChg": 1400
         }
       ]
     },
@@ -6872,6 +7369,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -6965,6 +7469,13 @@
           "feu": 2050,
           "teuChg": -30,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 882,
+          "feu": 1664,
+          "teuChg": -488,
+          "feuChg": -386
         }
       ]
     },
@@ -7063,6 +7574,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -7156,6 +7674,13 @@
           "feu": 1250,
           "teuChg": 0,
           "feuChg": -50
+        },
+        {
+          "yearMon": "202612",
+          "teu": 550,
+          "feu": 1100,
+          "teuChg": -150,
+          "feuChg": -150
         }
       ]
     },
@@ -7254,6 +7779,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -7349,11 +7881,18 @@
           "feuChg": -100
         },
         {
+          "yearMon": "202612",
+          "teu": 600,
+          "feu": 1150,
+          "teuChg": -50,
+          "feuChg": -50
+        },
+        {
           "yearMon": "202511",
           "teu": 400,
           "feu": 650,
-          "teuChg": -250,
-          "feuChg": -550
+          "teuChg": -200,
+          "feuChg": -500
         },
         {
           "yearMon": "202512",
@@ -7438,6 +7977,13 @@
           "feu": 1200,
           "teuChg": -200,
           "feuChg": -100
+        },
+        {
+          "yearMon": "202612",
+          "teu": 600,
+          "feu": 1150,
+          "teuChg": -50,
+          "feuChg": -50
         }
       ]
     },
@@ -7536,6 +8082,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -7629,6 +8182,13 @@
           "feu": 1050,
           "teuChg": 100,
           "feuChg": 150
+        },
+        {
+          "yearMon": "202612",
+          "teu": 600,
+          "feu": 1000,
+          "teuChg": -150,
+          "feuChg": -50
         }
       ]
     },
@@ -7727,6 +8287,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -7820,6 +8387,13 @@
           "feu": 710,
           "teuChg": 50,
           "feuChg": 60
+        },
+        {
+          "yearMon": "202612",
+          "teu": 600,
+          "feu": 1000,
+          "teuChg": 150,
+          "feuChg": 290
         }
       ]
     },
@@ -7918,6 +8492,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -8109,6 +8690,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -8202,6 +8790,13 @@
           "feu": 2300,
           "teuChg": -320,
           "feuChg": -240
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1650,
+          "feu": 2300,
+          "teuChg": 400,
+          "feuChg": 0
         }
       ]
     },
@@ -8300,6 +8895,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -8393,6 +8995,13 @@
           "feu": 2450,
           "teuChg": -70,
           "feuChg": -90
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1300,
+          "feu": 2250,
+          "teuChg": -200,
+          "feuChg": -200
         }
       ]
     },
@@ -8491,6 +9100,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -8584,6 +9200,13 @@
           "feu": 2450,
           "teuChg": 50,
           "feuChg": 50
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1300,
+          "feu": 2300,
+          "teuChg": -150,
+          "feuChg": -150
         }
       ]
     },
@@ -8682,6 +9305,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -8775,6 +9405,13 @@
           "feu": 1500,
           "teuChg": -300,
           "feuChg": -350
+        },
+        {
+          "yearMon": "202612",
+          "teu": 850,
+          "feu": 1500,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -8873,6 +9510,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -8966,6 +9610,13 @@
           "feu": 1800,
           "teuChg": 0,
           "feuChg": -50
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1200,
+          "feu": 1800,
+          "teuChg": 50,
+          "feuChg": 0
         }
       ]
     },
@@ -9064,6 +9715,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -9157,6 +9815,13 @@
           "feu": 1600,
           "teuChg": 400,
           "feuChg": 1000
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1260,
+          "feu": 2420,
+          "teuChg": 460,
+          "feuChg": 820
         }
       ]
     },
@@ -9255,6 +9920,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -9348,6 +10020,13 @@
           "feu": 1600,
           "teuChg": 350,
           "feuChg": 1000
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1260,
+          "feu": 2420,
+          "teuChg": 460,
+          "feuChg": 820
         }
       ]
     },
@@ -9446,6 +10125,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -9539,6 +10225,13 @@
           "feu": 1250,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 650,
+          "feu": 1150,
+          "teuChg": -50,
+          "feuChg": -100
         }
       ]
     },
@@ -9637,6 +10330,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -9730,6 +10430,13 @@
           "feu": 1200,
           "teuChg": 50,
           "feuChg": 50
+        },
+        {
+          "yearMon": "202612",
+          "teu": 605,
+          "feu": 1162,
+          "teuChg": -145,
+          "feuChg": -38
         }
       ]
     },
@@ -9828,6 +10535,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -9921,6 +10635,13 @@
           "feu": 2850,
           "teuChg": 650,
           "feuChg": 450
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2300,
+          "feu": 3100,
+          "teuChg": 50,
+          "feuChg": 250
         }
       ]
     },
@@ -10019,6 +10740,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -10112,6 +10840,13 @@
           "feu": 4900,
           "teuChg": 1200,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3900,
+          "feu": 4900,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -10210,6 +10945,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -10303,6 +11045,13 @@
           "feu": 4400,
           "teuChg": 620,
           "feuChg": 440
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3600,
+          "feu": 4200,
+          "teuChg": -100,
+          "feuChg": -200
         }
       ]
     },
@@ -10401,6 +11150,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -10494,6 +11250,13 @@
           "feu": 6100,
           "teuChg": 350,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3700,
+          "feu": 6000,
+          "teuChg": -50,
+          "feuChg": -100
         }
       ]
     },
@@ -10592,6 +11355,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -10685,6 +11455,13 @@
           "feu": 4200,
           "teuChg": 820,
           "feuChg": 640
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3600,
+          "feu": 4200,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -10783,6 +11560,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -10876,6 +11660,13 @@
           "feu": 4500,
           "teuChg": 650,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3600,
+          "feu": 4200,
+          "teuChg": 0,
+          "feuChg": -300
         }
       ]
     },
@@ -10974,6 +11765,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -11067,6 +11865,13 @@
           "feu": 2900,
           "teuChg": 400,
           "feuChg": 600
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2900,
+          "feu": 4100,
+          "teuChg": 750,
+          "feuChg": 1200
         }
       ]
     },
@@ -11165,6 +11970,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -11258,6 +12070,13 @@
           "feu": 100,
           "teuChg": -10,
           "feuChg": -20
+        },
+        {
+          "yearMon": "202612",
+          "teu": 50,
+          "feu": 100,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -11356,6 +12175,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -11449,6 +12275,13 @@
           "feu": 100,
           "teuChg": -10,
           "feuChg": -20
+        },
+        {
+          "yearMon": "202612",
+          "teu": 50,
+          "feu": 100,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -11547,6 +12380,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -11640,6 +12480,13 @@
           "feu": 100,
           "teuChg": -10,
           "feuChg": -20
+        },
+        {
+          "yearMon": "202612",
+          "teu": 50,
+          "feu": 100,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -11738,6 +12585,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -11831,6 +12685,13 @@
           "feu": 100,
           "teuChg": -10,
           "feuChg": -20
+        },
+        {
+          "yearMon": "202612",
+          "teu": 50,
+          "feu": 100,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -11929,6 +12790,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -12022,6 +12890,13 @@
           "feu": 100,
           "teuChg": -10,
           "feuChg": -20
+        },
+        {
+          "yearMon": "202612",
+          "teu": 50,
+          "feu": 100,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -12120,6 +12995,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -12209,6 +13091,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 20,
           "feu": 30,
           "teuChg": 0,
@@ -12311,6 +13200,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -12406,6 +13302,13 @@
           "feuChg": 0
         },
         {
+          "yearMon": "202612",
+          "teu": 750,
+          "feu": 1500,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
           "yearMon": "202511",
           "teu": 750,
           "feu": 1500,
@@ -12491,6 +13394,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 750,
+          "feu": 1500,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 750,
           "feu": 1500,
           "teuChg": 0,
@@ -12593,6 +13503,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -12688,6 +13605,13 @@
           "feuChg": 0
         },
         {
+          "yearMon": "202612",
+          "teu": 600,
+          "feu": 1200,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
           "yearMon": "202511",
           "teu": 450,
           "feu": 900,
@@ -12773,6 +13697,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 600,
+          "feu": 1200,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 600,
           "feu": 1200,
           "teuChg": 0,
@@ -12875,6 +13806,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": []
@@ -12974,6 +13912,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -13063,6 +14008,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 20,
           "feu": 30,
           "teuChg": 0,
@@ -13165,6 +14117,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -13254,6 +14213,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 20,
           "feu": 30,
           "teuChg": 0,
@@ -13356,6 +14322,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -13445,6 +14418,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 20,
           "feu": 30,
           "teuChg": 0,
@@ -13547,6 +14527,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -13636,6 +14623,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 20,
           "feu": 30,
           "teuChg": 0,
@@ -13738,6 +14732,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -13831,6 +14832,13 @@
           "feu": 450,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 450,
+          "feu": 750,
+          "teuChg": 200,
+          "feuChg": 300
         }
       ]
     },
@@ -13929,6 +14937,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -14022,6 +15037,13 @@
           "feu": 400,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 250,
+          "feu": 450,
+          "teuChg": 50,
+          "feuChg": 50
         }
       ]
     },
@@ -14120,6 +15142,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -14213,6 +15242,13 @@
           "feu": 400,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 270,
+          "feu": 440,
+          "teuChg": 70,
+          "feuChg": 40
         }
       ]
     },
@@ -14311,6 +15347,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -14404,6 +15447,13 @@
           "feu": 300,
           "teuChg": 100,
           "feuChg": 150
+        },
+        {
+          "yearMon": "202612",
+          "teu": 200,
+          "feu": 350,
+          "teuChg": 0,
+          "feuChg": 50
         }
       ]
     },
@@ -14502,6 +15552,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -14591,6 +15648,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 20,
           "feu": 30,
           "teuChg": 0,
@@ -14693,6 +15757,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -14782,6 +15853,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 100,
+          "feu": 150,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 100,
           "feu": 150,
           "teuChg": 0,
@@ -14884,6 +15962,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -14973,6 +16058,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 100,
+          "feu": 150,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 100,
           "feu": 150,
           "teuChg": 0,
@@ -15075,6 +16167,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -15168,6 +16267,13 @@
           "feu": 50,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 20,
+          "feu": 30,
+          "teuChg": -10,
+          "feuChg": -20
         }
       ]
     },
@@ -15266,6 +16372,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -15355,6 +16468,13 @@
         },
         {
           "yearMon": "202611",
+          "teu": 30,
+          "feu": 50,
+          "teuChg": 0,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
           "teu": 30,
           "feu": 50,
           "teuChg": 0,
@@ -15457,6 +16577,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -15550,6 +16677,13 @@
           "feu": 7000,
           "teuChg": 2040,
           "feuChg": 2680
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4500,
+          "feu": 5800,
+          "teuChg": -950,
+          "feuChg": -1200
         }
       ]
     },
@@ -15648,6 +16782,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -15741,6 +16882,13 @@
           "feu": 7000,
           "teuChg": 2140,
           "feuChg": 2550
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4500,
+          "feu": 5800,
+          "teuChg": -1200,
+          "feuChg": -1200
         }
       ]
     },
@@ -15839,6 +16987,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -15932,6 +17087,13 @@
           "feu": 4900,
           "teuChg": -150,
           "feuChg": 900
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 4500,
+          "teuChg": -100,
+          "feuChg": -400
         }
       ]
     },
@@ -16030,6 +17192,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -16123,6 +17292,13 @@
           "feu": 5150,
           "teuChg": 400,
           "feuChg": 1450
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3450,
+          "feu": 4700,
+          "teuChg": -350,
+          "feuChg": -450
         }
       ]
     },
@@ -16221,6 +17397,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -16314,6 +17497,13 @@
           "feu": 5300,
           "teuChg": 0,
           "feuChg": 1300
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3450,
+          "feu": 4700,
+          "teuChg": -550,
+          "feuChg": -600
         }
       ]
     },
@@ -16412,6 +17602,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -16504,6 +17701,13 @@
           "teu": 3500,
           "feu": 4500,
           "teuChg": 100,
+          "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3450,
+          "feu": 4700,
+          "teuChg": -50,
           "feuChg": 200
         }
       ]
@@ -16603,6 +17807,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -16696,6 +17907,13 @@
           "feu": 5700,
           "teuChg": 1100,
           "feuChg": 1800
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3500,
+          "feu": 4500,
+          "teuChg": -600,
+          "feuChg": -1200
         }
       ]
     },
@@ -16794,6 +18012,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -16887,6 +18112,13 @@
           "feu": 8150,
           "teuChg": 2100,
           "feuChg": 3150
+        },
+        {
+          "yearMon": "202612",
+          "teu": 6500,
+          "feu": 8700,
+          "teuChg": 100,
+          "feuChg": 550
         }
       ]
     },
@@ -16985,6 +18217,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -17078,6 +18317,13 @@
           "feu": 6000,
           "teuChg": 950,
           "feuChg": 900
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5600,
+          "feu": 7200,
+          "teuChg": 1350,
+          "feuChg": 1200
         }
       ]
     },
@@ -17176,6 +18422,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -17269,6 +18522,13 @@
           "feu": 5750,
           "teuChg": 1150,
           "feuChg": 1150
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5900,
+          "feu": 7300,
+          "teuChg": 1350,
+          "feuChg": 1550
         }
       ]
     },
@@ -17367,6 +18627,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -17460,6 +18727,13 @@
           "feu": 7200,
           "teuChg": -400,
           "feuChg": -200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8000,
+          "feu": 11000,
+          "teuChg": 2300,
+          "feuChg": 3800
         }
       ]
     },
@@ -17558,6 +18832,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -17651,6 +18932,13 @@
           "feu": 7200,
           "teuChg": -100,
           "feuChg": -300
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8000,
+          "feu": 11000,
+          "teuChg": 2000,
+          "feuChg": 3800
         }
       ]
     },
@@ -17749,6 +19037,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -17842,6 +19137,13 @@
           "feu": 4900,
           "teuChg": 0,
           "feuChg": -60
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2000,
+          "feu": 3800,
+          "teuChg": -600,
+          "feuChg": -1100
         }
       ]
     },
@@ -17940,6 +19242,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -18033,6 +19342,13 @@
           "feu": 4900,
           "teuChg": 0,
           "feuChg": -60
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2000,
+          "feu": 3800,
+          "teuChg": -600,
+          "feuChg": -1100
         }
       ]
     },
@@ -18131,6 +19447,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -18224,6 +19547,13 @@
           "feu": 4900,
           "teuChg": 0,
           "feuChg": -60
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2000,
+          "feu": 3800,
+          "teuChg": -600,
+          "feuChg": -1100
         }
       ]
     },
@@ -18322,6 +19652,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -18415,6 +19752,13 @@
           "feu": 4900,
           "teuChg": 50,
           "feuChg": -50
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3200,
+          "feu": 5900,
+          "teuChg": 600,
+          "feuChg": 1000
         }
       ]
     },
@@ -18513,6 +19857,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -18608,11 +19959,18 @@
           "feuChg": 400
         },
         {
+          "yearMon": "202612",
+          "teu": 2900,
+          "feu": 5700,
+          "teuChg": 0,
+          "feuChg": 300
+        },
+        {
           "yearMon": "202511",
           "teu": 1100,
           "feu": 2100,
           "teuChg": -1800,
-          "feuChg": -3300
+          "feuChg": -3600
         },
         {
           "yearMon": "202512",
@@ -18697,6 +20055,13 @@
           "feu": 5400,
           "teuChg": 350,
           "feuChg": 400
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2900,
+          "feu": 5700,
+          "teuChg": 0,
+          "feuChg": 300
         }
       ]
     },
@@ -18795,6 +20160,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -18881,6 +20253,13 @@
           "feu": 8300,
           "teuChg": 500,
           "feuChg": 300
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8000,
+          "feu": 9000,
+          "teuChg": 1100,
+          "feuChg": 700
         }
       ]
     },
@@ -18979,6 +20358,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -19058,6 +20444,13 @@
           "feu": 8300,
           "teuChg": -650,
           "feuChg": 100
+        },
+        {
+          "yearMon": "202612",
+          "teu": 7000,
+          "feu": 9000,
+          "teuChg": 1150,
+          "feuChg": 700
         }
       ]
     },
@@ -19156,6 +20549,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -19242,6 +20642,13 @@
           "feu": 10100,
           "teuChg": -900,
           "feuChg": -2700
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8900,
+          "feu": 12900,
+          "teuChg": 1100,
+          "feuChg": 2800
         }
       ]
     },
@@ -19340,6 +20747,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -19426,6 +20840,13 @@
           "feu": 10600,
           "teuChg": -1250,
           "feuChg": -3000
+        },
+        {
+          "yearMon": "202612",
+          "teu": 9000,
+          "feu": 11000,
+          "teuChg": 1150,
+          "feuChg": 400
         }
       ]
     },
@@ -19524,6 +20945,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": []
@@ -19623,6 +21051,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -19709,6 +21144,13 @@
           "feu": 13000,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 8700,
+          "feu": 13000,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -19807,6 +21249,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -19864,6 +21313,13 @@
           "teu": 1100,
           "feu": 1500,
           "teuChg": -100,
+          "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 1100,
+          "feu": 1500,
+          "teuChg": 0,
           "feuChg": 0
         }
       ]
@@ -19963,6 +21419,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -20058,11 +21521,18 @@
           "feuChg": 0
         },
         {
+          "yearMon": "202612",
+          "teu": 4700,
+          "feu": 7500,
+          "teuChg": 0,
+          "feuChg": -100
+        },
+        {
           "yearMon": "202511",
           "teu": 4100,
           "feu": 5500,
           "teuChg": -600,
-          "feuChg": -2100
+          "feuChg": -2000
         },
         {
           "yearMon": "202512",
@@ -20147,6 +21617,13 @@
           "feu": 7600,
           "teuChg": 0,
           "feuChg": 0
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4700,
+          "feu": 7500,
+          "teuChg": 0,
+          "feuChg": -100
         }
       ]
     },
@@ -20245,6 +21722,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -20338,6 +21822,13 @@
           "feu": 7800,
           "teuChg": 0,
           "feuChg": 200
+        },
+        {
+          "yearMon": "202612",
+          "teu": 4750,
+          "feu": 7950,
+          "teuChg": 150,
+          "feuChg": 150
         }
       ]
     },
@@ -20436,6 +21927,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -20529,6 +22027,13 @@
           "feu": 3500,
           "teuChg": 50,
           "feuChg": 100
+        },
+        {
+          "yearMon": "202612",
+          "teu": 2450,
+          "feu": 3500,
+          "teuChg": 0,
+          "feuChg": 0
         }
       ]
     },
@@ -20627,6 +22132,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -20720,6 +22232,13 @@
           "feu": 5700,
           "teuChg": 100,
           "feuChg": 400
+        },
+        {
+          "yearMon": "202612",
+          "teu": 3550,
+          "feu": 5600,
+          "teuChg": -50,
+          "feuChg": -100
         }
       ]
     },
@@ -20818,6 +22337,13 @@
           "naIndex": 8800,
           "euIndex": 4270,
           "asiaIndex": 392
+        },
+        {
+          "yearMon": "202612",
+          "radis": 3518,
+          "naIndex": 7510,
+          "euIndex": 5755,
+          "asiaIndex": 440
         }
       ],
       "rates": [
@@ -20911,6 +22437,13 @@
           "feu": 7600,
           "teuChg": 200,
           "feuChg": 450
+        },
+        {
+          "yearMon": "202612",
+          "teu": 5450,
+          "feu": 7700,
+          "teuChg": 0,
+          "feuChg": 100
         }
       ]
     }
