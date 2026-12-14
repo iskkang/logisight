@@ -110,7 +110,9 @@ async function collectProgressiveRailroading({ supabase, fetchImpl = fetch } = {
   }
 
   if (rows.length) {
-    const { error } = await supabase.from('maritime_news').upsert(rows, { onConflict: 'url', ignoreDuplicates: false });
+    // 충돌 키는 (url, lang). 2026-08-06 마이그레이션(20260806000001)이 url 전체 유니크를 떼고
+    // (url, lang) 복합 유니크를 달았다. 'url' 로 두면 42P10 으로 매번 거절당한다.
+    const { error } = await supabase.from('maritime_news').upsert(rows, { onConflict: 'url,lang', ignoreDuplicates: false });
     if (error) {
       out.errors.push(`upsert: ${JSON.stringify(error)}`);
       return out;
