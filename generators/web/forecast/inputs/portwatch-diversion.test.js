@@ -105,3 +105,37 @@ test('buildTwoPeriods: 7일 미만 데이터 → 한 기간만', () => {
 test('buildTwoPeriods: 빈 rows → null', () => {
   assert.equal(buildTwoPeriods([], B), null);
 });
+
+// ── IMF Portwatch 429 (HTTP 200 + JSON error) 처리 ──
+const { fetchPortwatchTransits, fetchAndBuildDiversion } = require('./portwatch-diversion');
+const json429 = { error: { code: 429, message: 'Unable to perform query. Too many requests.' } };
+const okBody = { features: [{ attributes: { date: '2026-12-20', n_container: 18 } }, { attributes: { date: '2026-12-19', n_container: 9 } }] };
+const fakeFetch = (bodies) => {
+  let i = 0;
+  const calls = { n: 0 };
+  const fn = async () => { calls.n++; const b = bodies[Math.min(i++, bodies.length - 1)]; return { ok: true, status: 200, json: async () => b }; };
+  fn.calls = calls;
+  return fn;
+};
+const noSleep = async () => {};
+
+test('fetchPortwatchTransits: JSON 429 후 재시도해 성공', async () => {
+  const f = fakeFetch([json429, json429, okBody]);
+  const rows = await fetchPortwatchTransits(21, { fetchImpl: f, sleep: noSleep });
+  assert.equal(f.calls.n, 3);
+  assert.deepEqual(rows.map((r) => r.date), ['2026-12-20', '2026-12-19']);
+});
+
+test('fetchAndBuildDiversion: 429 지속 → rateLimited 오류를 던짐 (조용한 null 아님)', async () => {
+  const f = fakeFetch([json429]);
+  await assert.rejects(
+    fetchAndBuildDiversion({ fetchImpl: f, sleep: noSleep, retryWaitsMs: [1, 1] }),
+    (e) => e.rateLimited === true,
+  );
+  assert.equal(f.calls.n, 3);
+});
+
+test('fetchAndBuildDiversion: 다른 ArcGIS 오류 → null', async () => {
+  const f = fakeFetch([{ error: { code: 400, message: 'Invalid query' } }]);
+  assert.equal(await fetchAndBuildDiversion({ fetchImpl: f, sleep: noSleep }), null);
+});

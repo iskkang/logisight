@@ -36,9 +36,29 @@ function buildCapeShare(rows, baseline) {
   };
 }
 
-// daysBack일치 수에즈 일별 데이터 조회.
-// ArcGIS REST는 date를 Unix 밀리초(epoch ms)로 반환.
-async function fetchPortwatchTransits(daysBack = 14) {
+// ArcGIS(IMF Portwatch)는 한도 초과를 HTTP 200 + {"error":{"code":429}} 로 돌려준다.
+// 예전엔 features 가 비어 "데이터 미수집"으로만 보였다 — 이제 429 를 구분해 재시도한다.
+class PortwatchRateLimitError extends Error {
+  constructor(message) { super(message); this.name = 'PortwatchRateLimitError'; this.rateLimited = true; }
+}
+
+// ArcGIS 한도 창은 1분 — 60s, 90s, 135s 후 재시도 (총 ~5분, 잡 timeout 10분 안).
+const RETRY_WAITS_MS = [60000, 90000, 135000];
+const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
+
+function isRateLimit(status, json) {
+  if (status === 429) return true;
+  const code = Number(json?.error?.code);
+  const msg = String(json?.error?.message || '');
+  return code === 429 || /too many requests/i.test(msg);
+}
+
+// daysBack일치 수에즈 일별 데이터 조회. 429 는 재시도, 다른 ArcGIS 오류는 즉시 throw.
+// opts: { fetchImpl, sleep, retryWaitsMs } — 테스트용 주입.
+async function fetchPortwatchTransits(daysBack = 14, opts = {}) {
+  const fetchImpl = opts.fetchImpl || fetch;
+  const sleep = opts.sleep || sleepMs;
+  const waits = opts.retryWaitsMs || RETRY_WAITS_MS;
   const since = new Date(Date.now() - daysBack * 86400000).toISOString().slice(0, 10);
   const params = new URLSearchParams({
     where: `portid='${SUEZ_ID}' AND date >= TIMESTAMP '${since} 00:00:00'`,
@@ -47,18 +67,31 @@ async function fetchPortwatchTransits(daysBack = 14) {
     resultRecordCount: '50',
     orderByFields: 'date DESC',
   });
-  const res = await fetch(`${PORTWATCH_URL}?${params}`, {
-    headers: { 'User-Agent': UA },
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const json = await res.json();
-  return (json?.features ?? [])
-    .map((f) => ({
-      date: new Date(f.attributes.date).toISOString().slice(0, 10),
-      n_container: f.attributes.n_container,
-    }))
-    .filter((r) => r.date && r.n_container != null);
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetchImpl(`${PORTWATCH_URL}?${params}`, {
+      headers: { 'User-Agent': UA },
+      signal: AbortSignal.timeout(15000),
+    });
+    let json = null;
+    try { json = await res.json(); } catch (_) { json = null; }
+    if (isRateLimit(res.status, json)) {
+      const detail = json?.error?.message || `HTTP ${res.status}`;
+      if (attempt >= waits.length) {
+        throw new PortwatchRateLimitError(`IMF Portwatch 429 (${attempt + 1}회 시도): ${detail}`);
+      }
+      console.warn(`  portwatch-diversion: 429 (${detail}) — ${Math.round(waits[attempt] / 1000)}s 후 재시도 (${attempt + 1}/${waits.length})`);
+      await sleep(waits[attempt]);
+      continue;
+    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (json?.error) throw new Error(`ArcGIS error ${json.error.code}: ${json.error.message}`);
+    return (json?.features ?? [])
+      .map((f) => ({
+        date: new Date(f.attributes.date).toISOString().slice(0, 10),
+        n_container: f.attributes.n_container,
+      }))
+      .filter((r) => r.date && r.n_container != null);
+  }
 }
 
 // rows 전체에서 현재 주(days 1-7)와 이전 주(days 8-14) 두 기간을 계산.
@@ -77,15 +110,20 @@ function buildTwoPeriods(rows, baseline) {
 }
 
 // 합성: fetch 21일 → buildTwoPeriods. 실패 시 null (더미 금지).
-async function fetchAndBuildDiversion() {
+// 재시도 후에도 429 면 PortwatchRateLimitError 를 그대로 던진다 — 호출자가 소프트 실패 처리.
+async function fetchAndBuildDiversion(opts = {}) {
   try {
-    const rows = await fetchPortwatchTransits(21);
+    const rows = await fetchPortwatchTransits(21, opts);
     if (!rows.length) return null;
     return buildTwoPeriods(rows);
   } catch (e) {
+    if (e && e.rateLimited) throw e;
     console.warn('  portwatch-diversion: 실패 —', e.message);
     return null;
   }
 }
 
-module.exports = { buildCapeShare, buildTwoPeriods, fetchPortwatchTransits, fetchAndBuildDiversion, SUEZ_BASELINE, SOURCE };
+module.exports = {
+  buildCapeShare, buildTwoPeriods, fetchPortwatchTransits, fetchAndBuildDiversion,
+  PortwatchRateLimitError, SUEZ_BASELINE, SOURCE,
+};
