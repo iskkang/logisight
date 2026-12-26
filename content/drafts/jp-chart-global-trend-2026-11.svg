@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="720" height="300" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#1a2433">世界のコンテナスポット指数 — 直近の推移</text>
+<text x="24" y="50" font-size="11" fill="#828d9d">週次 · 直近 26 週(2026-06-29〜2026-12-21)</text>
+<line x1="56" y1="252.0" x2="702" y2="252.0" stroke="#e5e9f0" stroke-width="1"/>
+<text x="48" y="256.0" font-size="10" text-anchor="end" fill="#828d9d">1,000</text>
+<line x1="56" y1="207.5" x2="702" y2="207.5" stroke="#e5e9f0" stroke-width="1"/>
+<text x="48" y="211.5" font-size="10" text-anchor="end" fill="#828d9d">2,000</text>
+<line x1="56" y1="163.0" x2="702" y2="163.0" stroke="#e5e9f0" stroke-width="1"/>
+<text x="48" y="167.0" font-size="10" text-anchor="end" fill="#828d9d">3,000</text>
+<line x1="56" y1="118.5" x2="702" y2="118.5" stroke="#e5e9f0" stroke-width="1"/>
+<text x="48" y="122.5" font-size="10" text-anchor="end" fill="#828d9d">4,000</text>
+<line x1="56" y1="74.0" x2="702" y2="74.0" stroke="#e5e9f0" stroke-width="1"/>
+<text x="48" y="78.0" font-size="10" text-anchor="end" fill="#828d9d">5,000</text>
+<text x="56.0" y="270" font-size="10" text-anchor="middle" fill="#828d9d">06/29</text>
+<text x="211.0" y="270" font-size="10" text-anchor="middle" fill="#828d9d">08/10</text>
+<text x="366.1" y="270" font-size="10" text-anchor="middle" fill="#828d9d">09/21</text>
+<text x="521.1" y="270" font-size="10" text-anchor="middle" fill="#828d9d">11/02</text>
+<text x="702.0" y="270" font-size="10" text-anchor="middle" fill="#828d9d">12/21</text>
+<path class="line" d="M56.0 148.4 L81.8 154.8 L107.7 159.4 L133.5 160.2 L159.4 153.8 L185.2 150.7 L211.0 147.2 L236.9 144.8 L262.7 140.3 L288.6 136.7 L314.4 133.5 L340.2 132.4 L366.1 132.4 L391.9 133.5 L417.8 133.5 L443.6 132.8 L469.4 132.7 L495.3 132.4 L521.1 134.8 L547.0 137.5 L572.8 140.6 L598.6 137.7 L624.5 136.0 L650.3 131.1 L676.2 126.8 L702.0 123.8" fill="none" stroke="#1B4D8C" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="123.8" r="3" fill="#1B4D8C"/>
+<path class="line" d="M56.0 215.9 L81.8 213.1 L107.7 211.5 L133.5 211.9 L159.4 213.9 L185.2 214.6 L211.0 214.3 L236.9 215.4 L262.7 214.9 L288.6 214.8 L314.4 213.6 L340.2 212.1 L366.1 211.2 L391.9 210.9 L417.8 211.4 L443.6 210.9 L469.4 213.0 L495.3 212.8 M547.0 211.1 L572.8 210.9 L598.6 211.6 L624.5 212.6 L650.3 211.2 L676.2 212.4 L702.0 209.2" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="209.2" r="3" fill="#0d9488"/>
+<path class="line" d="M56.0 94.9 L81.8 90.1 L107.7 94.2 L133.5 101.9 L159.4 107.2 L185.2 105.3 L211.0 103.4 L236.9 95.1 L262.7 97.5 L288.6 97.8 L314.4 97.3 L340.2 96.3 L366.1 97.7 L391.9 99.2 L417.8 102.9 L443.6 96.9 L469.4 92.5 L495.3 99.4 L521.1 101.2 L547.0 104.9 L572.8 110.7 L598.6 117.1 L624.5 104.8 L650.3 102.6 L676.2 91.4" fill="none" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="676.2" cy="91.4" r="3" fill="#b45309"/>
+<path class="line" d="M56.0 131.2 L81.8 119.4 L107.7 125.1 L133.5 133.4 L159.4 135.1 L185.2 136.0 L211.0 132.3 L236.9 137.6 L262.7 136.7 L288.6 139.9 L314.4 140.8 L340.2 144.9 L366.1 146.1 L391.9 147.7 L417.8 147.7 L443.6 145.3 L469.4 138.1 L495.3 140.2 L521.1 142.9 L547.0 141.4 L572.8 141.3 L598.6 145.4 L624.5 143.6 L650.3 141.1 L676.2 137.0 L702.0 128.5" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="128.5" r="3" fill="#7c3aed"/>
+<rect x="56" y="283" width="14" height="3" fill="#1B4D8C"/>
+<text x="75" y="289" font-size="10" fill="#828d9d">SCFI 総合</text>
+<rect x="216" y="283" width="14" height="3" fill="#0d9488"/>
+<text x="235" y="289" font-size="10" fill="#828d9d">CCFI 総合</text>
+<rect x="376" y="283" width="14" height="3" fill="#b45309"/>
+<text x="395" y="289" font-size="10" fill="#828d9d">WCI 総合</text>
+<rect x="536" y="283" width="14" height="3" fill="#7c3aed"/>
+<text x="555" y="289" font-size="10" fill="#828d9d">FBX 総合</text>
+</svg>
